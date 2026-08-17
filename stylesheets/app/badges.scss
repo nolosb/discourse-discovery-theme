@@ -1,0 +1,10 @@
+.discourse-tag.box {
+  background-color: var(--feed-gray-50);
+  padding: 4px 6px 4px 8px;
+  border-radius: var(--feed-radius-md);
+}
+
+.badge-category__wrapper .badge-category.--style-square::before,
+.badge-category__wrapper .badge-category.--style-emoji .emoji {
+  display: none;
+}

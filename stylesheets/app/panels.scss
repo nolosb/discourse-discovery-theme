@@ -1,0 +1,31 @@
+// Common views
+.users-directory,
+.contents.body-page,
+.container .user-main,
+.container.tags-index,
+.container.badges,
+.container.show-badge,
+.group-index .container.group,
+.groups-index,
+.docs,
+.private_message,
+.archetype-regular #main-outlet > .regular, // Topics page
+ #upcoming-events-calendar,
+.reviewable-container,
+div.edit-category,
+.search-container {
+  @include panel;
+}
+
+// .list-container {
+//   @include panel;
+//   padding-block-start: 0;
+//   border-top-left-radius: 0;
+//   border-top-right-radius: 0;
+// }
+
+// Adjustments
+// FAQ page
+.body-page {
+  max-width: var(--d-max-width);
+}

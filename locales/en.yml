@@ -1,0 +1,44 @@
+en:
+  theme_metadata:
+    description: "A clean, feed-style community theme with sidebar widgets and route-aware banners."
+  extra_banners:
+    latest:
+      title: "Latest Discussions"
+      description: "Join the conversation on the most recent topics from the community."
+    top:
+      title: "Top Discussions"
+      description: "The most popular topics ranked by engagement and activity."
+    hot:
+      title: "Hot Discussions"
+      description: "Topics generating the most activity right now."
+    unread:
+      title: "Unread Discussions"
+      description: "Topics you haven't caught up on yet."
+    new:
+      title: "New Discussions"
+      description: "Fresh topics posted since your last visit."
+    unseen:
+      title: "Unseen Discussions"
+      description: "Topics you haven't opened yet."
+    bookmarks:
+      title: "Your Bookmarks"
+      description: "Topics and posts you've saved for later."
+    categories:
+      title: "Categories"
+      description: "Browse all discussion categories."
+    tags:
+      title: "Tags"
+      description: "Explore topics by tag."
+  sidebar:
+    upcoming_events:
+      title: "Upcoming Events"
+      empty: "No upcoming events."
+    trending_topics:
+      title: "Trending Topics"
+    top_contributors:
+      title: "Top Contributors"
+    community_stats:
+      title: "Community Stats"
+      members: "Total Members"
+      topics: "Total Topics"
+      active_users: "Active Today"

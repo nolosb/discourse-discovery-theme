@@ -1,0 +1,13 @@
+.list-controls {
+  background: transparent;
+  margin-block-end: var(--feed-space-lg);
+
+  .category-breadcrumb {
+    display: none;
+  }
+
+  #navigation-bar {
+    border-bottom: 1px solid var(--content-border-color);
+    flex: 1;
+  }
+}

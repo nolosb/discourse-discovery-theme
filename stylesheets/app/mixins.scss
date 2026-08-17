@@ -1,0 +1,7 @@
+@mixin panel {
+  box-sizing: border-box;
+  background-color: var(--feed-surface);
+  border-radius: var(--d-border-radius-large);
+  padding: var(--feed-space-lg);
+  border: var(--feed-border);
+}

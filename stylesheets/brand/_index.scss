@@ -1,0 +1,48 @@
+:root {
+  // Surface
+  --feed-surface: #fff;
+  --feed-border: 1px solid var(--feed-gray-200);
+
+  // Typography
+  --feed-font-family: system-ui, -apple-system, "Segoe UI", roboto, sans-serif;
+  --feed-h1-size: 1.875rem; // 30px
+  --feed-h2-size: 1.5rem; // 24px
+  --feed-h3-size: 1.25rem; // 20px
+  --feed-h4-size: 1.125rem; // 18px
+  --feed-body-size: 1rem; // 16px
+  --feed-small-size: 0.875rem; // 14px
+  --feed-line-height: 1.6;
+
+  // Neutral grays
+  --feed-gray-50: #f9fafb;
+  --feed-gray-100: #f3f4f6;
+  --feed-gray-200: #e5e7eb;
+  --feed-gray-300: #d1d5db;
+  --feed-gray-400: #9ca3af;
+  --feed-gray-500: #6b7280;
+  --feed-gray-600: #4b5563;
+  --feed-gray-700: #374151;
+  --feed-gray-800: #1f2937;
+  --feed-gray-900: #111827;
+
+  // Brand colors
+  --feed-blue: #3b82f6;
+  --feed-purple: #8b5cf6;
+  --feed-green: #10b981;
+  --feed-red: #ef4444;
+
+  // Spacing
+  --feed-space-xs: 0.25rem; // 4px
+  --feed-space-sm: 0.5rem; // 8px
+  --feed-space-md: 1rem; // 16px
+  --feed-space-lg: 1.5rem; // 24px
+  --feed-space-xl: 2rem; // 32px
+  --feed-space-2xl: 3rem; // 48px
+  --feed-space-3xl: 4rem; // 64px
+
+  // Border radius
+  --feed-radius-sm: 0.375rem; // 6px
+  --feed-radius-md: 0.5rem; // 8px
+  --feed-radius-lg: 0.75rem; // 12px
+  --feed-radius-xl: 1rem; // 16px
+}
