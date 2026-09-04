@@ -1,11 +1,7 @@
-@use "lib/viewport";
-
 // Full-width layout
 // Based on discourse-full-width-component (center-main-outlet branch)
-// Extended with right sidebar support
 :root {
-  --d-max-width: 1000px;
-  --d-sidebar-right-width: 20rem;
+  --d-max-width: var(--pulse-page-width);
 }
 
 .wrap {
@@ -44,35 +40,21 @@
   --main-outlet-width: minmax(0, var(--d-max-width));
   display: grid;
   grid-template-areas:
-    "sidebar spacer-left content spacer-right sidebar-right"
-    "sidebar spacer-left below-content spacer-right sidebar-right";
-  grid-template-columns:
-    0 var(--spacer-width) var(--main-outlet-width) var(--spacer-width)
-    0;
+    "sidebar spacer-left content spacer-right"
+    "sidebar spacer-left below-content spacer-right";
+  grid-template-columns: 0 var(--spacer-width) var(--main-outlet-width) var(
+      --spacer-width
+    );
   gap: 0;
   padding: 0;
-
-  @media (width >= 64rem) {
-    &:has(.sidebar-right:not(:empty)) {
-      grid-template-columns:
-        0 var(--spacer-width) var(--main-outlet-width) var(--spacer-width)
-        var(--d-sidebar-right-width);
-    }
-  }
 
   body.has-sidebar-page & {
     grid-template-columns:
       var(--d-sidebar-width) var(--spacer-width) var(--main-outlet-width)
-      var(--spacer-width) 0;
-    gap: 0;
+      var(--spacer-width);
 
-    @media (width >= 64rem) {
-      &:has(.sidebar-right:not(:empty)) {
-        grid-template-columns:
-          var(--d-sidebar-width) var(--spacer-width) var(--main-outlet-width)
-          var(--spacer-width) var(--d-sidebar-right-width);
-      }
-    }
+    // core adds a column gap in this state; the spacer columns are the gap
+    gap: 0;
 
     .sidebar-wrapper {
       width: var(--d-sidebar-width);
@@ -86,21 +68,6 @@
 
   .sidebar-wrapper {
     width: 100%;
-  }
-
-  .sidebar-right {
-    grid-area: sidebar-right;
-    display: none;
-
-    @media (width >= 64rem) {
-      display: block;
-      background: var(--secondary);
-      position: sticky;
-      top: var(--main-outlet-offset, 0);
-      height: calc(100dvh - var(--main-outlet-offset, 0px));
-      overflow-y: auto;
-      padding: var(--pulse-space-md);
-    }
   }
 
   #main-outlet {
@@ -121,10 +88,6 @@
 #main-outlet > .regular {
   max-width: var(--d-max-width);
   margin: 0 auto;
-
-  body.has-sidebar-page & {
-    margin: 0 auto;
-  }
 }
 
 // Header grid
@@ -165,7 +128,7 @@
           1fr
           auto;
 
-        @media screen and (width <= 1000px) {
+        @include viewport.until(lg) {
           gap: 0.5em;
         }
 

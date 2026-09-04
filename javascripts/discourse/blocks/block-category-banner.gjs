@@ -3,20 +3,19 @@ import { service } from "@ember/service";
 import { trustHTML } from "@ember/template";
 import { block } from "discourse/blocks";
 import bodyClass from "discourse/helpers/body-class";
-import Category from "discourse/models/category";
 import dCategoryBadge from "discourse/ui-kit/helpers/d-category-badge";
 import dIcon from "discourse/ui-kit/helpers/d-icon";
 
+// Page title and excerpt of the current category. Reads the category from
+// the discovery service, like the sidebar blocks.
 @block("theme:pulse:category-banner", {
   description: "Displays a plain category banner with title and excerpt",
 })
 export default class BlockCategoryBanner extends Component {
-  @service router;
+  @service discovery;
 
-  // `currentRoute` is tracked, so this recomputes on navigation
   get category() {
-    const slug = this.router.currentRoute?.params?.category_slug_path_with_id;
-    return slug ? Category.findBySlugPathWithID(slug) : null;
+    return this.discovery.category;
   }
 
   get showCategoryIcon() {
@@ -33,7 +32,7 @@ export default class BlockCategoryBanner extends Component {
   <template>
     {{#if this.category}}
       {{bodyClass "has-category-banner"}}
-      <div class="block-category-banner__layout">
+      <div class="block-category-banner">
         <h1 class="block-category-banner__title">
           {{#if this.showCategoryIcon}}
             {{this.categoryNameBadge}}

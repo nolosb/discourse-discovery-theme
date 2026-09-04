@@ -1,6 +1,11 @@
 .list-controls {
   background: transparent;
-  margin-block-end: var(--pulse-space-lg);
+  margin-block-end: var(--pulse-space-md);
+
+  // core adds its own bottom margin on the container; one gap is enough
+  .navigation-container {
+    margin-bottom: 0;
+  }
 
   .category-breadcrumb {
     display: none;

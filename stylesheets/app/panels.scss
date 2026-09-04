@@ -20,13 +20,21 @@ div.edit-category,
 }
 
 // Topic lists — no panel when discourse-list-styles renders cards,
-// they draw their own surfaces on the page background
+// they draw their own surfaces on the page background.
+// The gap above comes from .list-controls (navigation.scss); the panel
+// only adds the gap below so it clears the end of the page.
 .navigation-topics,
 .navigation-category,
 .tags-page {
   .list-container:not(:has(.topic-list.--grid-cards)) {
     @include panel;
-    margin-block: 1.5rem !important;
+    margin-block-end: var(--pulse-space-lg);
+
+    // core reserves 100px under the list for the page end; inside a panel
+    // that is a blank block, the panel's own margin does the job
+    #list-area {
+      margin-bottom: 0;
+    }
   }
 }
 

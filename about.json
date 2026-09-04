@@ -40,11 +40,8 @@
   },
   "modifiers": {
     "svg_icons": [
-      "calendar",
-      "fire",
       "trophy",
-      "chart-bar",
-      "plus"
+      "compass"
     ]
   },
   "learn_more": "https://meta.discourse.org/t/beginners-guide-to-using-discourse-themes/91966"

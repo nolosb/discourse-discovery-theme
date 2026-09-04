@@ -58,7 +58,7 @@ export default class BlockExtraBanner extends Component {
   <template>
     {{#if this.showOnRoute}}
       {{bodyClass "has-extra-banner"}}
-      <div class="block-extra-banner__layout --{{this.simpleRouteName}}">
+      <div class="block-extra-banner --{{this.simpleRouteName}}">
         <h1 class="block-extra-banner__title">{{this.bannerTitle}}</h1>
         <p
           class="block-extra-banner__description"

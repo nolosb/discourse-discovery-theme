@@ -1,7 +1,7 @@
-.block-category-banner__layout {
+.block-category-banner {
   padding: var(--pulse-space-lg) 0;
 
-  .block-category-banner__title {
+  &__title {
     display: flex;
     align-items: center;
     gap: var(--pulse-space-sm);
@@ -31,7 +31,7 @@
     }
   }
 
-  .block-category-banner__description {
+  &__description {
     font-size: var(--pulse-body-size);
     color: var(--pulse-gray-500);
     margin: 0;

@@ -1,7 +1,7 @@
-.block-extra-banner__layout {
+.block-extra-banner {
   padding: var(--pulse-space-lg) 0;
 
-  .block-extra-banner__title {
+  &__title {
     font-size: var(--pulse-h1-size);
     font-weight: 700;
     color: var(--primary);
@@ -9,7 +9,7 @@
     line-height: 1.2;
   }
 
-  .block-extra-banner__description {
+  &__description {
     font-size: var(--pulse-body-size);
     color: var(--pulse-gray-500);
     margin: 0;

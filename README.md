@@ -1,12 +1,11 @@
 # Pulse
 
-A clean community theme for Discourse that surfaces what's happening: trending topics, upcoming events, and community stats in a right-hand sidebar, plus route-aware banners.
+A clean community theme for Discourse: a full-width layout and a discovery sidebar whose panels admins configure themselves.
 
 Built on the Blocks API:
 
-- **Right sidebar blocks** — upcoming events, trending topics, top contributors, and community stats
-- **Route-aware banners** — contextual headers on top-menu routes and the tags page
-- **Full-width layout** with a persistent header logo
+- **Discovery sidebar blocks** — space (the current category and its subcategories), leaderboard, and resource links. Every entry of a block's setting is one panel, scoped to categories or acting as the site-wide default.
+- **Full-width layout** with a persistent header logo and a header "New Topic" button
 
 ## Development
 
