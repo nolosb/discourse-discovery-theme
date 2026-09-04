@@ -7,11 +7,13 @@
 }
 
 // Category badge chip tinted from the category color,
-// adapted from Meta Branded (small radius instead of pill)
+// adapted from Meta Branded (small radius instead of pill).
+// Both schemes keep the tint subtle: a faint wash close to the surface
+// behind neutral text, so the chip reads as meta data rather than a label.
 @mixin category-badge($font-size: var(--pulse-meta-size), $line-height: null) {
   background-color: light-dark(
-    oklch(from var(--category-badge-color) 97% calc(c * 0.1) h),
-    oklch(from var(--category-badge-color) 45% calc(c * 0.5) h)
+    oklch(from var(--category-badge-color) 98% calc(c * 0.06) h),
+    oklch(from var(--category-badge-color) 22% calc(c * 0.15) h)
   );
   font-size: $font-size;
   padding: 0.125rem var(--pulse-space-sm);
@@ -22,11 +24,8 @@
   }
 
   .badge-category {
-    // muted, meta-text friendly
-    color: light-dark(
-      oklch(from var(--category-badge-color) 35% calc(c * 0.7) h),
-      oklch(from var(--category-badge-color) 90% calc(c * 0.6) h)
-    );
+    // text stays neutral; only the wash carries the category colour
+    color: var(--primary-high);
 
     &__name {
       overflow: visible;

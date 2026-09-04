@@ -84,34 +84,6 @@ en:
                     label: "Icon"
                   description:
                     label: "Description"
-  extra_banners:
-    latest:
-      title: "Latest Discussions"
-      description: "Join the conversation on the most recent topics from the community."
-    top:
-      title: "Top Discussions"
-      description: "The most popular topics ranked by engagement and activity."
-    hot:
-      title: "Hot Discussions"
-      description: "Topics generating the most activity right now."
-    unread:
-      title: "Unread Discussions"
-      description: "Topics you haven't caught up on yet."
-    new:
-      title: "New Discussions"
-      description: "Fresh topics posted since your last visit."
-    unseen:
-      title: "Unseen Discussions"
-      description: "Topics you haven't opened yet."
-    bookmarks:
-      title: "Your Bookmarks"
-      description: "Topics and posts you've saved for later."
-    categories:
-      title: "Categories"
-      description: "Browse all discussion categories."
-    tags:
-      title: "Tags"
-      description: "Explore topics by tag."
   space:
     all_spaces: "Spaces"
     all_spaces_link: "All spaces"

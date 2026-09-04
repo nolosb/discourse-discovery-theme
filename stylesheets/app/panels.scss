@@ -30,6 +30,13 @@ div.edit-category,
     @include panel;
     margin-block-end: var(--pulse-space-lg);
 
+    // same inset as the sidebar panels; the first and last cells sit flush
+    // with the inner edge so row dividers and text share one left edge
+    padding: var(--pulse-panel-padding);
+
+    --d-topic-list-data-padding-inline-start: 0;
+    --d-topic-list-data-padding-inline-end: 0;
+
     // core reserves 100px under the list for the page end; inside a panel
     // that is a blank block, the panel's own margin does the job
     #list-area {
