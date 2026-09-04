@@ -11,7 +11,7 @@ import dIcon from "discourse/ui-kit/helpers/d-icon";
 import dNumber from "discourse/ui-kit/helpers/d-number";
 import { i18n } from "discourse-i18n";
 
-@block("theme:feed:top-contributors", {
+@block("theme:pulse:top-contributors", {
   description: "Displays top contributors by likes received",
   args: {
     title: { type: "string" },

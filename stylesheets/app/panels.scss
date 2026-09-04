@@ -1,5 +1,6 @@
 // Common views
 .users-directory,
+.navigation-categories #list-area,
 .contents.body-page,
 .container .user-main,
 .container.tags-index,
@@ -13,16 +14,21 @@
  #upcoming-events-calendar,
 .reviewable-container,
 div.edit-category,
+.boxed.white.admin-content,
 .search-container {
   @include panel;
 }
 
-// .list-container {
-//   @include panel;
-//   padding-block-start: 0;
-//   border-top-left-radius: 0;
-//   border-top-right-radius: 0;
-// }
+// Topic lists — no panel when discourse-list-styles renders cards,
+// they draw their own surfaces on the page background
+.navigation-topics,
+.navigation-category,
+.tags-page {
+  .list-container:not(:has(.topic-list.--grid-cards)) {
+    @include panel;
+    margin-block: 1.5rem !important;
+  }
+}
 
 // Adjustments
 // FAQ page

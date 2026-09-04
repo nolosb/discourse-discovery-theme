@@ -1,39 +1,39 @@
 .block-sidebar__title {
   display: flex;
   align-items: center;
-  gap: var(--feed-space-sm);
-  font-size: var(--feed-h4-size);
+  gap: var(--pulse-space-sm);
+  font-size: var(--pulse-h4-size);
   font-weight: 600;
   color: var(--primary);
-  margin: 0 0 var(--feed-space-md);
+  margin: 0 0 var(--pulse-space-md);
 
   .d-icon {
-    color: var(--feed-gray-400);
+    color: var(--pulse-gray-400);
   }
 }
 
 // Upcoming Events
 .block-upcoming-events__layout {
-  padding: var(--feed-space-md) 0;
+  padding: var(--pulse-space-md) 0;
 }
 
 .block-upcoming-events__list {
   display: flex;
   flex-direction: column;
-  gap: var(--feed-space-sm);
+  gap: var(--pulse-space-sm);
 }
 
 .block-upcoming-events__event {
   display: flex;
   align-items: center;
-  gap: var(--feed-space-md);
-  padding: var(--feed-space-sm);
-  border-radius: var(--feed-radius-md);
+  gap: var(--pulse-space-md);
+  padding: var(--pulse-space-sm);
+  border-radius: var(--pulse-radius-md);
   color: var(--primary);
   text-decoration: none;
 
   &:hover {
-    background: var(--feed-gray-50);
+    background: var(--pulse-gray-50);
   }
 }
 
@@ -45,8 +45,8 @@
   justify-content: center;
   width: 2.75rem;
   height: 2.75rem;
-  background: var(--feed-gray-50);
-  border-radius: var(--feed-radius-md);
+  background: var(--pulse-gray-50);
+  border-radius: var(--pulse-radius-md);
   line-height: 1;
 }
 
@@ -59,13 +59,13 @@
 }
 
 .block-upcoming-events__day {
-  font-size: var(--feed-body-size);
+  font-size: var(--pulse-body-size);
   font-weight: 700;
   color: var(--primary);
 }
 
 .block-upcoming-events__name {
-  font-size: var(--feed-small-size);
+  font-size: var(--pulse-small-size);
   font-weight: 500;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -74,32 +74,32 @@
 
 // Trending Topics
 .block-trending-topics__layout {
-  padding: var(--feed-space-md) 0;
+  padding: var(--pulse-space-md) 0;
 }
 
 .block-trending-topics__list {
   display: flex;
   flex-direction: column;
-  gap: var(--feed-space-xs);
+  gap: var(--pulse-space-xs);
 }
 
 .block-trending-topics__topic {
   display: flex;
   align-items: baseline;
-  gap: var(--feed-space-sm);
-  padding: var(--feed-space-sm);
-  border-radius: var(--feed-radius-md);
+  gap: var(--pulse-space-sm);
+  padding: var(--pulse-space-sm);
+  border-radius: var(--pulse-radius-md);
   color: var(--primary);
   text-decoration: none;
 
   &:hover {
-    background: var(--feed-gray-50);
+    background: var(--pulse-gray-50);
   }
 }
 
 .block-trending-topics__topic-title {
   flex: 1;
-  font-size: var(--feed-small-size);
+  font-size: var(--pulse-small-size);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -107,31 +107,31 @@
 
 .block-trending-topics__topic-replies {
   flex-shrink: 0;
-  font-size: var(--feed-small-size);
-  color: var(--feed-gray-400);
+  font-size: var(--pulse-small-size);
+  color: var(--pulse-gray-400);
 }
 
 // Top Contributors
 .block-top-contributors__layout {
-  padding: var(--feed-space-md) 0;
+  padding: var(--pulse-space-md) 0;
 }
 
 .block-top-contributors__list {
   display: flex;
   flex-direction: column;
-  gap: var(--feed-space-xs);
+  gap: var(--pulse-space-xs);
 }
 
 .block-top-contributors__user {
   display: flex;
   align-items: center;
-  gap: var(--feed-space-sm);
-  padding: var(--feed-space-sm);
-  border-radius: var(--feed-radius-md);
+  gap: var(--pulse-space-sm);
+  padding: var(--pulse-space-sm);
+  border-radius: var(--pulse-radius-md);
   cursor: pointer;
 
   &:hover {
-    background: var(--feed-gray-50);
+    background: var(--pulse-gray-50);
   }
 
   .avatar {
@@ -141,7 +141,7 @@
 
 .block-top-contributors__name {
   flex: 1;
-  font-size: var(--feed-small-size);
+  font-size: var(--pulse-small-size);
   font-weight: 500;
   color: var(--primary);
   overflow: hidden;
@@ -151,15 +151,15 @@
 
 .block-top-contributors__score {
   flex-shrink: 0;
-  font-size: var(--feed-small-size);
-  color: var(--feed-gray-400);
+  font-size: var(--pulse-small-size);
+  color: var(--pulse-gray-400);
 }
 
 // Community Stats
 .block-community-stats__layout {
-  background: var(--feed-gray-50);
-  border-radius: var(--feed-radius-lg);
-  padding: var(--feed-space-md);
+  background: var(--pulse-gray-50);
+  border-radius: var(--pulse-radius-lg);
+  padding: var(--pulse-space-md);
 }
 
 .block-community-stats__list {
@@ -171,16 +171,16 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: var(--feed-space-sm) 0;
+  padding: var(--pulse-space-sm) 0;
 }
 
 .block-community-stats__label {
-  font-size: var(--feed-small-size);
-  color: var(--feed-gray-600);
+  font-size: var(--pulse-small-size);
+  color: var(--pulse-gray-600);
 }
 
 .block-community-stats__value {
-  font-size: var(--feed-small-size);
+  font-size: var(--pulse-small-size);
   font-weight: 600;
   color: var(--primary);
 }

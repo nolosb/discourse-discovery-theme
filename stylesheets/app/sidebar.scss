@@ -4,27 +4,27 @@
 
 .sidebar-wrapper {
   --d-sidebar-background: transparent;
-  --d-sidebar-border-color: var(--feed-gray-200);
+  --d-sidebar-border-color: var(--pulse-gray-200);
   --d-sidebar-section-border-color: transparent;
-  --d-sidebar-highlight-background: var(--feed-gray-100);
+  --d-sidebar-highlight-background: var(--pulse-gray-100);
   --d-sidebar-highlight-color: var(--primary);
-  --d-sidebar-active-background: var(--feed-surface);
+  --d-sidebar-active-background: var(--pulse-surface);
   --d-sidebar-active-color: var(--primary);
   --d-sidebar-active-icon-color: var(--primary);
   --d-sidebar-active-font-weight: 600;
-  --d-sidebar-link-color: var(--feed-gray-700);
-  --d-sidebar-link-icon-color: var(--feed-gray-500);
-  --d-sidebar-header-color: var(--feed-gray-500);
-  --d-sidebar-header-icon-color: var(--feed-gray-400);
+  --d-sidebar-link-color: var(--pulse-gray-700);
+  --d-sidebar-link-icon-color: var(--pulse-gray-500);
+  --d-sidebar-header-color: var(--pulse-gray-500);
+  --d-sidebar-header-icon-color: var(--pulse-gray-400);
   --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
-    var(--feed-space-md);
+    var(--pulse-space-md);
   --d-sidebar-width: 18rem;
 }
 
 .sidebar-section-link-wrapper .sidebar-section-link.active {
   box-shadow:
-    0 1px 3px 0 rgb(0, 0, 0, 0.1),
-    0 1px 2px -1px rgb(0, 0, 0, 0.1);
+    0 1px 3px 0 color-mix(in srgb, var(--primary) 10%, transparent),
+    0 1px 2px -1px color-mix(in srgb, var(--primary) 10%, transparent);
 }
 
 .sidebar-footer-wrapper .sidebar-footer-container::before {

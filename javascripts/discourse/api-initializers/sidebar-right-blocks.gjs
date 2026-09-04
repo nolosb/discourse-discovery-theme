@@ -16,6 +16,11 @@ export default apiInitializer((api) => {
         icon: "calendar",
         count: 3,
       },
+      conditions: {
+        type: "setting",
+        name: "discourse_post_event_enabled",
+        enabled: true,
+      },
     },
     {
       block: BlockTrendingTopics,
@@ -35,6 +40,11 @@ export default apiInitializer((api) => {
         icon: "trophy",
         count: 5,
         period: "all",
+      },
+      conditions: {
+        type: "setting",
+        name: "enable_user_directory",
+        enabled: true,
       },
     },
     {

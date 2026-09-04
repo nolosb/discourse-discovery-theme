@@ -1,18 +1,18 @@
 .block-extra-banner__layout {
-  padding: var(--feed-space-lg) 0;
+  padding: var(--pulse-space-lg) 0;
 
   .block-extra-banner__title {
-    font-size: var(--feed-h1-size);
+    font-size: var(--pulse-h1-size);
     font-weight: 700;
     color: var(--primary);
-    margin: 0 0 var(--feed-space-xs);
+    margin: 0 0 var(--pulse-space-xs);
     line-height: 1.2;
   }
 
   .block-extra-banner__description {
-    font-size: var(--feed-body-size);
-    color: var(--feed-gray-500);
+    font-size: var(--pulse-body-size);
+    color: var(--pulse-gray-500);
     margin: 0;
-    line-height: var(--feed-line-height);
+    line-height: var(--pulse-line-height);
   }
 }

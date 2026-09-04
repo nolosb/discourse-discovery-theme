@@ -8,7 +8,7 @@ import DAsyncContent from "discourse/ui-kit/d-async-content";
 import dIcon from "discourse/ui-kit/helpers/d-icon";
 import { i18n } from "discourse-i18n";
 
-@block("theme:feed:upcoming-events", {
+@block("theme:pulse:upcoming-events", {
   description: "Displays upcoming events from discourse-post-event plugin",
   args: {
     title: { type: "string" },
@@ -44,12 +44,6 @@ export default class BlockUpcomingEvents extends Component {
           <div class="spinner small"></div>
         </div>
       </:loading>
-
-      <:empty>
-        <div class="block-upcoming-events__empty">
-          {{i18n (themePrefix "sidebar.upcoming_events.empty")}}
-        </div>
-      </:empty>
 
       <:content as |events|>
         <div class="block-upcoming-events__layout">

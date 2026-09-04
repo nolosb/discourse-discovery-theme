@@ -1,0 +1,40 @@
+.block-category-banner__layout {
+  padding: var(--pulse-space-lg) 0;
+
+  .block-category-banner__title {
+    display: flex;
+    align-items: center;
+    gap: var(--pulse-space-sm);
+    font-size: var(--pulse-h1-size);
+    font-weight: 700;
+    color: var(--primary);
+    margin: 0 0 var(--pulse-space-xs);
+    line-height: 1.2;
+
+    .d-icon {
+      color: var(--pulse-gray-400);
+    }
+
+    // Keep the category icon, but no chip treatment here —
+    // the title reads exactly like the extra banner titles
+    .badge-category__wrapper {
+      background: none;
+      padding: 0;
+      font-size: inherit;
+
+      .badge-category {
+        gap: var(--pulse-space-sm);
+        font-size: inherit;
+        font-weight: inherit;
+        color: var(--primary);
+      }
+    }
+  }
+
+  .block-category-banner__description {
+    font-size: var(--pulse-body-size);
+    color: var(--pulse-gray-500);
+    margin: 0;
+    line-height: var(--pulse-line-height);
+  }
+}

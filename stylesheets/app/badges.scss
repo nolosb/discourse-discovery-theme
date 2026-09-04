@@ -1,10 +1,21 @@
 .discourse-tag.box {
-  background-color: var(--feed-gray-50);
+  background-color: var(--pulse-gray-50);
   padding: 4px 6px 4px 8px;
-  border-radius: var(--feed-radius-md);
+  border-radius: var(--pulse-radius-md);
 }
 
-.badge-category__wrapper .badge-category.--style-square::before,
-.badge-category__wrapper .badge-category.--style-emoji .emoji {
-  display: none;
+.badge-category__wrapper {
+  @include category-badge;
+}
+
+// Category list: top-level category titles stay plain —
+// only subcategory badges keep the chip treatment
+.category-list .category-text-title .badge-category__wrapper {
+  background: none;
+  padding: 0;
+  font-size: inherit;
+
+  .badge-category {
+    color: var(--primary);
+  }
 }

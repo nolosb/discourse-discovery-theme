@@ -17,7 +17,7 @@ const ROUTE_CONFIG = {
   "tags.index": { name: "tags" },
 };
 
-@block("theme:feed:extra-banner", {
+@block("theme:pulse:extra-banner", {
   description: "Displays route-specific banners with title and description",
 })
 export default class BlockExtraBanner extends Component {

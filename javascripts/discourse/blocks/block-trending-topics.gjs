@@ -9,7 +9,7 @@ import dIcon from "discourse/ui-kit/helpers/d-icon";
 import dReplaceEmoji from "discourse/ui-kit/helpers/d-replace-emoji";
 import { i18n } from "discourse-i18n";
 
-@block("theme:feed:trending-topics", {
+@block("theme:pulse:trending-topics", {
   description: "Displays trending/hot topics",
   args: {
     title: { type: "string" },

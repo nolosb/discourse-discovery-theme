@@ -1,7 +1,35 @@
 @mixin panel {
   box-sizing: border-box;
-  background-color: var(--feed-surface);
+  background-color: var(--pulse-surface);
   border-radius: var(--d-border-radius-large);
-  padding: var(--feed-space-lg);
-  border: var(--feed-border);
+  padding: var(--pulse-space-lg);
+  border: var(--pulse-border);
+}
+
+// Category badge chip tinted from the category color,
+// adapted from Meta Branded (small radius instead of pill)
+@mixin category-badge($font-size: var(--pulse-meta-size), $line-height: null) {
+  background-color: light-dark(
+    oklch(from var(--category-badge-color) 97% calc(c * 0.1) h),
+    oklch(from var(--category-badge-color) 45% calc(c * 0.5) h)
+  );
+  font-size: $font-size;
+  padding: 0.125rem var(--pulse-space-sm);
+  border-radius: var(--pulse-radius-sm);
+
+  @if $line-height {
+    line-height: $line-height;
+  }
+
+  .badge-category {
+    // muted, meta-text friendly
+    color: light-dark(
+      oklch(from var(--category-badge-color) 35% calc(c * 0.7) h),
+      oklch(from var(--category-badge-color) 90% calc(c * 0.6) h)
+    );
+
+    &__name {
+      overflow: visible;
+    }
+  }
 }

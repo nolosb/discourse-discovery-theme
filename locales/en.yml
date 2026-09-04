@@ -1,6 +1,6 @@
 en:
   theme_metadata:
-    description: "A clean, feed-style community theme with sidebar widgets and route-aware banners."
+    description: "A clean community theme that surfaces what's happening: trending topics, upcoming events, and community stats in a right-hand sidebar, plus route-aware banners."
   extra_banners:
     latest:
       title: "Latest Discussions"
@@ -32,7 +32,6 @@ en:
   sidebar:
     upcoming_events:
       title: "Upcoming Events"
-      empty: "No upcoming events."
     trending_topics:
       title: "Trending Topics"
     top_contributors:

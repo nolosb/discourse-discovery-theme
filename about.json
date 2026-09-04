@@ -1,15 +1,15 @@
 {
-  "name": "Feed",
+  "name": "Pulse",
   "component": false,
-  "license_url": "https://github.com/nolosb/discourse-feed-theme/blob/main/LICENSE",
-  "about_url": "https://github.com/nolosb/discourse-feed-theme",
+  "license_url": "https://github.com/nolosb/discourse-pulse-theme/blob/main/LICENSE",
+  "about_url": "https://github.com/nolosb/discourse-pulse-theme",
   "authors": "nolosb",
   "theme_version": "0.0.1",
   "minimum_discourse_version": null,
   "maximum_discourse_version": null,
   "assets": {},
   "color_schemes": {
-    "Feed Light": {
+    "Pulse Light": {
       "primary": "222222",
       "secondary": "ffffff",
       "tertiary": "222222",
@@ -19,6 +19,20 @@
       "highlight": "fef3c7",
       "selected": "d1f0ff",
       "hover": "f2f2f2",
+      "danger": "ef4444",
+      "success": "10b981",
+      "love": "ef4444"
+    },
+    "Pulse Dark": {
+      "primary": "e8e8e8",
+      "secondary": "161616",
+      "tertiary": "e8e8e8",
+      "quaternary": "8b5cf6",
+      "header_background": "161616",
+      "header_primary": "e8e8e8",
+      "highlight": "a87137",
+      "selected": "1f3442",
+      "hover": "222222",
       "danger": "ef4444",
       "success": "10b981",
       "love": "ef4444"

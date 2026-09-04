@@ -9,7 +9,7 @@ import dIcon from "discourse/ui-kit/helpers/d-icon";
 import dNumber from "discourse/ui-kit/helpers/d-number";
 import { i18n } from "discourse-i18n";
 
-@block("theme:feed:community-stats", {
+@block("theme:pulse:community-stats", {
   description: "Displays community statistics",
   args: {
     title: { type: "string" },

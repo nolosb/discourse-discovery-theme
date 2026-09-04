@@ -1,6 +1,6 @@
-# Feed
+# Pulse
 
-A clean, feed-style community theme for Discourse with sidebar widgets and route-aware banners.
+A clean community theme for Discourse that surfaces what's happening: trending topics, upcoming events, and community stats in a right-hand sidebar, plus route-aware banners.
 
 Built on the Blocks API:
 

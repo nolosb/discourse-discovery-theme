@@ -1,4 +1,5 @@
 import { apiInitializer } from "discourse/lib/api";
+import BlockCategoryBanner from "../blocks/block-category-banner";
 import BlockExtraBanner from "../blocks/block-extra-banner";
 
 export default apiInitializer((api) => {
@@ -13,6 +14,14 @@ export default apiInitializer((api) => {
           urls: ["/tags"],
         },
       ],
+    },
+    {
+      block: BlockCategoryBanner,
+      id: "category-banner",
+      conditions: {
+        type: "route",
+        pages: ["CATEGORY_PAGES"],
+      },
     },
   ]);
 });
