@@ -30,3 +30,12 @@
 .sidebar-footer-wrapper .sidebar-footer-container::before {
   display: none;
 }
+
+// The left sidebar is the user's cockpit, built from blocks and API sections.
+// Core's community, categories and tags sections do not fit that model;
+// user-created sections stay.
+.sidebar-section-wrapper[data-section-name="community"],
+.sidebar-section-wrapper[data-section-name="categories"],
+.sidebar-section-wrapper[data-section-name="tags"] {
+  display: none;
+}

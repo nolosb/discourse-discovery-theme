@@ -139,3 +139,57 @@ resources:
               type: icon
             description:
               type: string
+
+user:
+  type: objects
+  default:
+    - placement: sidebar
+      show_title: true
+      show_notifications: true
+  schema:
+    name: user
+    identifier: placement
+    properties:
+      placement:
+        type: enum
+        required: true
+        default: sidebar
+        choices:
+          - sidebar
+          - none
+      show_title:
+        type: boolean
+      show_notifications:
+        type: boolean
+
+quick_actions:
+  type: objects
+  default:
+    - placement: sidebar
+      show_new_topic: true
+      show_drafts: true
+      show_bookmarks: true
+      show_messages: true
+      show_assigned: true
+  schema:
+    name: quick_actions
+    identifier: placement
+    properties:
+      placement:
+        type: enum
+        required: true
+        default: sidebar
+        choices:
+          - sidebar
+          - none
+      show_new_topic:
+        type: boolean
+      show_drafts:
+        type: boolean
+      show_bookmarks:
+        type: boolean
+      show_messages:
+        type: boolean
+      show_assigned:
+        type: boolean
+

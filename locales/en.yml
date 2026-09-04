@@ -84,6 +84,48 @@ en:
                     label: "Icon"
                   description:
                     label: "Description"
+      user:
+        description: "The user block at the top of the left sidebar: avatar, name, title and unread notifications. Anonymous visitors see login and signup instead."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this block renders. Choose none to disable it."
+            show_title:
+              label: "Show user title"
+            show_notifications:
+              label: "Show unread notifications"
+      quick_actions:
+        description: "The user's shortcuts under the user block: new topic, drafts, bookmarks, messages and assignments. Logged-in users only."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this block renders. Choose none to disable it."
+            show_new_topic:
+              label: "Show new topic"
+            show_drafts:
+              label: "Show drafts"
+              description: "With the number of open drafts."
+            show_bookmarks:
+              label: "Show bookmarks"
+            show_messages:
+              label: "Show messages"
+              description: "With the number of new and unread messages. Hidden when the user cannot send messages."
+            show_assigned:
+              label: "Show assigned"
+              description: "Only when the assign plugin is enabled and the user can be assigned."
+  quick_actions:
+    drafts: "Drafts"
+    bookmarks: "Bookmarks"
+    messages: "Messages"
+    assigned: "Assigned"
+  user:
+    log_in: "Log in"
+    sign_up: "Sign up"
+    unread_notifications:
+      one: "%{count} unread"
+      other: "%{count} unread"
   space:
     all_spaces: "Spaces"
     all_spaces_link: "All spaces"

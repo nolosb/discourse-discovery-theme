@@ -17,47 +17,17 @@
   gap: var(--pulse-space-sm);
 }
 
-.header-new-topic {
-  display: flex;
-  align-items: center;
-  margin-left: 0.25em;
-  overflow: visible;
-  width: auto;
-}
-
-#header-create-topic {
-  --d-header-icon-color: var(--d-button-primary-icon-color);
-  white-space: nowrap;
-  font-size: var(--font-down-1);
-  width: auto;
-
-  .d-icon {
-    width: 0.75em;
-    height: 0.75em;
-    margin-right: 0.35em;
-  }
-
-  .d-button-label {
-    overflow: visible;
-    text-overflow: unset;
-  }
-
-  @include viewport.until(sm) {
-    .d-button-label {
-      display: none;
-    }
-
-    .d-icon {
-      margin-right: 0;
-    }
-  }
-}
-
-// Hide default create topic button in navigation
-// (core wraps it in a DComboButton — hide the wrapper too,
-// or it keeps its flex slot and gap)
+// Hide the create topic button in the navigation bar: new topic lives in
+// the sidebar's quick actions block. Core wraps the button in a
+// DComboButton, so hide the wrapper too or it keeps its flex slot and gap.
 .navigation-controls .topic-create-button__combo,
 .navigation-controls #create-topic,
 .navigation-controls #create-topic + .fk-d-menu__trigger {
   display: none !important;
+}
+
+// Chat lives in the sidebar's chat panel on desktop; the header icon would
+// be a second entry point. Mobile keeps it, the sidebar is collapsed there.
+html.desktop-view .d-header-icons .chat-header-icon {
+  display: none;
 }
