@@ -2,8 +2,6 @@ en:
   theme_metadata:
     description: "A clean community theme: a cockpit sidebar on the left and a configurable discovery sidebar on the right (via the Discovery Sidebar component)."
     settings:
-      hide_navbar_dropdowns:
-        description: "Hide the category and tag dropdowns in the navbar on pages where discovery sidebar panels render."
       new_topic:
         description: "The new topic button at the top of the left sidebar."
         schema:

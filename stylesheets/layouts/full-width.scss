@@ -1,9 +1,5 @@
 // Full-width layout
 // Based on discourse-full-width-component (center-main-outlet branch)
-:root {
-  --d-max-width: var(--pulse-page-width);
-}
-
 .wrap {
   max-width: unset;
 }
@@ -24,7 +20,7 @@
 }
 
 .d-header #site-text-logo {
-  font-size: clamp(var(--pulse-body-size), 2.5vw, var(--pulse-h3-size));
+  font-size: clamp(var(--t-pulse-body-size), 2.5vw, var(--t-pulse-h3-size));
 
   .has-sidebar-page & {
     white-space: wrap;
@@ -102,11 +98,11 @@
       grid-template-areas: "logo search . panel";
       grid-template-columns:
         auto
-        minmax(0, 24rem)
+        minmax(0, var(--t-pulse-header-search-width))
         1fr
         auto;
       align-items: center;
-      gap: 0.75em;
+      gap: var(--t-pulse-space-sm);
 
       .d-header-mode {
         grid-area: search;
@@ -117,20 +113,12 @@
         }
       }
 
-      .d-header .title {
-        min-width: auto;
-      }
-
       .has-sidebar-page & {
         grid-template-columns:
-          calc(var(--d-sidebar-width) - 11px)
-          minmax(0, 24rem)
+          calc(var(--d-sidebar-width) - var(--t-pulse-header-logo-offset))
+          minmax(0, var(--t-pulse-header-search-width))
           1fr
           auto;
-
-        @include viewport.until(lg) {
-          gap: 0.5em;
-        }
 
         .d-header-mode {
           grid-area: search;
@@ -154,10 +142,15 @@
     }
   }
 
+  // desktop hides core's sidebar toggle (sidebar-collapsed.scss), so the logo
+  // starts at the page inset; mobile keeps the toggle and leaves room for it
   .home-logo-wrapper-outlet {
     grid-area: logo;
-    margin-left: 3.7em;
-    margin-right: 0.725em;
+    margin-inline: var(--t-pulse-space-md) var(--t-pulse-space-sm);
+
+    html.mobile-view & {
+      margin-inline-start: var(--t-pulse-header-toggle-width);
+    }
     display: flex;
     overflow: visible;
 
@@ -174,7 +167,7 @@
 
 .extra-info-wrapper {
   grid-area: search;
-  max-width: 24rem;
+  max-width: var(--t-pulse-header-search-width);
   width: 100%;
   box-sizing: border-box;
   padding: 0;
@@ -207,17 +200,6 @@ body.sidebar-animate {
 
   .d-header-wrap .wrap {
     transition: none;
-  }
-}
-
-.d-header-icons {
-  display: flex;
-}
-
-.rtl {
-  .d-header .title {
-    margin-right: 3.7em;
-    margin-left: 0.725em;
   }
 }
 

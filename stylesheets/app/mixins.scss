@@ -1,23 +1,26 @@
 @mixin panel {
   box-sizing: border-box;
-  background-color: var(--pulse-surface);
+  background-color: var(--t-pulse-surface);
   border-radius: var(--d-border-radius-large);
-  padding: var(--pulse-space-lg);
-  border: var(--pulse-border);
+  padding: var(--t-pulse-space-lg);
+  border: var(--t-pulse-border);
 }
 
 // Category badge chip tinted from the category color,
 // adapted from Meta Branded (small radius instead of pill).
 // Both schemes keep the tint subtle: a faint wash close to the surface
 // behind neutral text, so the chip reads as meta data rather than a label.
-@mixin category-badge($font-size: var(--pulse-meta-size), $line-height: null) {
+@mixin category-badge(
+  $font-size: var(--t-pulse-meta-size),
+  $line-height: null
+) {
   background-color: light-dark(
     oklch(from var(--category-badge-color) 98% calc(c * 0.06) h),
     oklch(from var(--category-badge-color) 22% calc(c * 0.15) h)
   );
   font-size: $font-size;
-  padding: 0.125rem var(--pulse-space-sm);
-  border-radius: var(--pulse-radius-sm);
+  padding: var(--t-pulse-space-2xs) var(--t-pulse-space-sm);
+  border-radius: var(--t-pulse-radius-sm);
 
   @if $line-height {
     line-height: $line-height;

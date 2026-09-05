@@ -1,12 +1,13 @@
 .list-controls {
   background: transparent;
-  margin-block-end: var(--pulse-space-md);
+  margin-block-end: var(--t-pulse-space-md);
 
   // core adds its own bottom margin on the container; one gap is enough
   .navigation-container {
     margin-bottom: 0;
   }
 
+  // the category and tag dropdowns repeat what the sidebar panels show
   .category-breadcrumb {
     display: none;
   }

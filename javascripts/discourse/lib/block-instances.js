@@ -15,8 +15,8 @@ export function rootCategory(category) {
 }
 
 function placementMatches(entry, placement) {
-  // a fresh entry has no placement yet; treat it as the default sidebar
-  return (entry.placement ?? "discovery-sidebar") === placement;
+  // a fresh entry has no placement yet; treat it as placed where it is asked
+  return (entry.placement ?? placement) === placement;
 }
 
 function scopeMatches(entry, category) {

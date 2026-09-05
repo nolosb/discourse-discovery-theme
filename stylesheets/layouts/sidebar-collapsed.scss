@@ -6,28 +6,24 @@ html.desktop-view {
   .header-sidebar-toggle {
     display: none;
   }
-
-  .d-header .home-logo-wrapper-outlet {
-    margin-left: var(--pulse-space-md);
-  }
 }
 
 body.sidebar-collapsed {
-  --d-sidebar-width: 4.5rem;
+  --d-sidebar-width: var(--t-pulse-sidebar-rail-width);
 
   // the header's logo column normally mirrors the sidebar width; the rail is
   // too narrow for the logo, so the column takes the logo's own width
   .d-header > .wrap .contents {
     grid-template-columns:
       auto
-      minmax(0, 24rem)
+      minmax(0, var(--t-pulse-header-search-width))
       1fr
       auto;
   }
 
   .sidebar-wrapper {
     --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
-      var(--pulse-space-sm);
+      var(--t-pulse-space-sm);
   }
 
   // new topic: a square with the icon centred; the icon keeps a label margin
@@ -37,7 +33,7 @@ body.sidebar-collapsed {
     justify-content: center;
 
     &__button {
-      width: var(--pulse-new-topic-height);
+      width: var(--t-pulse-new-topic-height);
       padding-inline: 0;
     }
 
@@ -52,7 +48,7 @@ body.sidebar-collapsed {
 
   // bottom group (Sidebar User Menu component): avatar and icon rows only
   .sidebar-user-menu {
-    padding-inline: var(--pulse-space-sm);
+    padding-inline: var(--t-pulse-space-sm);
 
     &__toggle {
       display: none;
@@ -104,8 +100,8 @@ body.sidebar-collapsed {
     .sidebar-section-link-content-badge {
       position: absolute;
       top: 0;
-      right: var(--pulse-space-xs);
-      font-size: 0.625rem;
+      right: var(--t-pulse-space-xs);
+      font-size: var(--t-pulse-2xs-size);
     }
   }
 }

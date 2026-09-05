@@ -1,106 +1,103 @@
 :root {
   // Surface
-  --pulse-surface: var(--secondary);
-  --pulse-border: 1px solid var(--pulse-gray-200);
+  --t-pulse-surface: var(--secondary);
+  --t-pulse-border: 1px solid var(--t-pulse-gray-200);
 
   // Typography
-  --pulse-font-family: system-ui, -apple-system, "Segoe UI", roboto, sans-serif;
-  --pulse-h1-size: 1.875rem; // 30px
-  --pulse-h2-size: 1.5rem; // 24px
-  --pulse-h3-size: 1.25rem; // 20px
-  --pulse-h4-size: 1.125rem; // 18px
-  --pulse-body-size: 1rem; // 16px
-  --pulse-small-size: 0.875rem; // 14px
-  --pulse-xs-size: 0.75rem; // 12px
-  --pulse-meta-size: 0.875rem; // 14px — one size for all meta data
-  --pulse-line-height: 1.6;
+  --t-pulse-h3-size: 1.25rem; // 20px
+  --t-pulse-h4-size: 1.125rem; // 18px
+  --t-pulse-body-size: 1rem; // 16px
+  --t-pulse-small-size: 0.875rem; // 14px
+  --t-pulse-xs-size: 0.75rem; // 12px
+  --t-pulse-2xs-size: 0.625rem; // 10px — count badges in the collapsed rail
+  --t-pulse-meta-size: 0.875rem; // 14px — one size for all meta data
 
   // Route core meta text through the shared meta size:
   // tags and topic list stats match category badges
-  --d-tag-font-size: var(--pulse-meta-size);
-  --d-topic-list-data-font-size: var(--pulse-meta-size);
+  --d-tag-font-size: var(--t-pulse-meta-size);
+  --d-topic-list-data-font-size: var(--t-pulse-meta-size);
 
   // Neutral grays, mapped to the scheme-generated primary scale
   // so they follow the active (light/dark) color scheme
-  --pulse-gray-50: var(--primary-50);
-  --pulse-gray-100: var(--primary-100);
-  --pulse-gray-200: var(--primary-200);
-  --pulse-gray-300: var(--primary-300);
-  --pulse-gray-400: var(--primary-400);
-  --pulse-gray-500: var(--primary-500);
-  --pulse-gray-600: var(--primary-600);
-  --pulse-gray-700: var(--primary-700);
-  --pulse-gray-800: var(--primary-800);
-  --pulse-gray-900: var(--primary-900);
+  --t-pulse-gray-50: var(--primary-50);
+  --t-pulse-gray-200: var(--primary-200);
+  --t-pulse-gray-300: var(--primary-300);
+  --t-pulse-gray-400: var(--primary-400);
+  --t-pulse-gray-500: var(--primary-500);
+  --t-pulse-gray-700: var(--primary-700);
 
-  // Accent colors, mapped to scheme colors
-  --pulse-purple: var(--quaternary);
-  --pulse-green: var(--success);
-  --pulse-red: var(--danger);
+  // Online presence
+  --t-pulse-green: var(--success);
 
   // Spacing
-  --pulse-space-xs: 0.25rem; // 4px
-  --pulse-space-sm: 0.5rem; // 8px
-  --pulse-space-md: 1rem; // 16px
-  --pulse-space-lg: 1.5rem; // 24px
-  --pulse-space-xl: 2rem; // 32px
-  --pulse-space-2xl: 3rem; // 48px
-  --pulse-space-3xl: 4rem; // 64px
+  --t-pulse-space-2xs: 0.125rem; // 2px
+  --t-pulse-space-xs: 0.25rem; // 4px
+  --t-pulse-space-sm: 0.5rem; // 8px
+  --t-pulse-space-md: 1rem; // 16px
+  --t-pulse-space-lg: 1.5rem; // 24px
 
   // Border radius
-  --pulse-radius-sm: 0.375rem; // 6px
-  --pulse-radius-md: 0.5rem; // 8px
-  --pulse-radius-lg: 0.75rem; // 12px
-  --pulse-radius-xl: 1rem; // 16px
+  --t-pulse-radius-sm: 0.375rem; // 6px
+  --t-pulse-radius-md: 0.5rem; // 8px
+  --t-pulse-radius-xl: 1rem; // 16px
 
   // Core mixes tertiary toward the background for badges on light schemes;
   // the theme's blue holds up at full strength, so use it everywhere
   --tertiary-med-or-tertiary: var(--tertiary);
 
   // Header: the notifications button and the user menu's tab column share
-  // one width so the bell sits over its tab when the menu opens
-  --pulse-header-menu-width: 2.75rem;
+  // one width so the bell sits over its tab when the menu opens; the search
+  // column caps the floating search field; the toggle width is the room the
+  // logo leaves for core's sidebar toggle on mobile; the logo offset is the
+  // measured difference between the sidebar width and the header's logo
+  // column that keeps the logo on the sidebar's inner edge
+  --t-pulse-header-menu-width: 2.75rem;
+  --t-pulse-header-search-width: 24rem;
+  --t-pulse-header-toggle-width: 3.75rem;
+  --t-pulse-header-logo-offset: 0.6875rem; // 11px
 
   // Sidebar: the new topic button's height, shared with the collapse
-  // control so the control can centre on it
-  --pulse-new-topic-height: 2.5rem;
+  // control so the control can centre on it; the control's own size; the
+  // width of the icon rail the sidebar collapses to
+  --t-pulse-new-topic-height: 2.5rem;
+  --t-pulse-collapse-toggle-size: 1.5rem;
+  --t-pulse-sidebar-rail-width: 4.5rem;
 
-  // Page
-  --pulse-page-width: 1000px;
+  // Page and sidebar widths; core reads them through its own variables
+  --t-pulse-page-width: 1000px;
+  --t-pulse-sidebar-width: 18rem;
+  --d-max-width: var(--t-pulse-page-width);
+  --d-sidebar-width: var(--t-pulse-sidebar-width);
 
-  // Panel tokens shared by the cockpit components and the Discovery Sidebar
-  // component's overrides below.
-  --pulse-panel-padding: var(--pulse-space-md);
-  --pulse-panel-accent: var(--tertiary);
+  // Accent for counts and active states, shared with both components below
+  --t-pulse-accent: var(--tertiary);
 
   // Sidebar User Menu component: the identity group at the sidebar bottom.
-  --sidebar-user-menu-bg: var(--pulse-gray-50);
-  --sidebar-user-menu-border: var(--pulse-border);
-  --sidebar-user-menu-padding: var(--pulse-space-md);
-  --sidebar-user-menu-radius: var(--pulse-radius-md);
-  --sidebar-user-menu-muted: var(--pulse-gray-500);
-  --sidebar-user-menu-accent: var(--pulse-panel-accent);
-  --sidebar-user-menu-online: var(--pulse-green);
-  --sidebar-user-menu-text-size: var(--pulse-body-size);
-  --sidebar-user-menu-meta-size: var(--pulse-meta-size);
-  --sidebar-user-menu-items-size: var(--pulse-small-size);
-  --sidebar-user-menu-icon-size: var(--pulse-small-size);
-  --sidebar-user-menu-bell-size: var(--pulse-body-size);
+  --tc-sidebarUserMenu-bg: var(--t-pulse-gray-50);
+  --tc-sidebarUserMenu-border: var(--t-pulse-border);
+  --tc-sidebarUserMenu-padding: var(--t-pulse-space-md);
+  --tc-sidebarUserMenu-radius: var(--t-pulse-radius-md);
+  --tc-sidebarUserMenu-muted: var(--t-pulse-gray-500);
+  --tc-sidebarUserMenu-accent: var(--t-pulse-accent);
+  --tc-sidebarUserMenu-online: var(--t-pulse-green);
+  --tc-sidebarUserMenu-text-size: var(--t-pulse-body-size);
+  --tc-sidebarUserMenu-meta-size: var(--t-pulse-meta-size);
+  --tc-sidebarUserMenu-items-size: var(--t-pulse-small-size);
+  --tc-sidebarUserMenu-icon-size: var(--t-pulse-small-size);
+  --tc-sidebarUserMenu-bell-size: var(--t-pulse-body-size);
 
   // Discovery Sidebar component: restyle its panels from the tokens above.
   // Change a value here and every panel follows.
-  --discovery-sidebar-width: 18rem;
-  --discovery-sidebar-gap: var(--pulse-space-lg);
-  --discovery-sidebar-panel-gap: var(--pulse-space-md);
-  --discovery-sidebar-panel-bg: var(--pulse-surface);
-  --discovery-sidebar-panel-border: var(--pulse-border);
-  --discovery-sidebar-panel-radius: var(--d-border-radius-large);
-  --discovery-sidebar-panel-padding: var(--pulse-panel-padding);
-  --discovery-sidebar-panel-title-size: var(--pulse-body-size);
-  --discovery-sidebar-panel-heading-size: var(--pulse-h4-size);
-  --discovery-sidebar-panel-text-size: var(--pulse-small-size);
-  --discovery-sidebar-panel-meta-size: var(--pulse-xs-size);
-  --discovery-sidebar-panel-muted: var(--pulse-gray-500);
-  --discovery-sidebar-panel-accent: var(--pulse-panel-accent);
-  --discovery-sidebar-row-hover-bg: var(--pulse-gray-50);
+  --tc-discoverySidebar-width: var(--t-pulse-sidebar-width);
+  --tc-discoverySidebar-gap: var(--t-pulse-space-lg);
+  --tc-discoverySidebar-panel-gap: var(--t-pulse-space-md);
+  --tc-discoverySidebar-panel-bg: var(--t-pulse-surface);
+  --tc-discoverySidebar-panel-border: var(--t-pulse-border);
+  --tc-discoverySidebar-panel-radius: var(--d-border-radius-large);
+  --tc-discoverySidebar-panel-padding: var(--t-pulse-space-md);
+  --tc-discoverySidebar-panel-title-size: var(--t-pulse-body-size);
+  --tc-discoverySidebar-panel-meta-size: var(--t-pulse-meta-size);
+  --tc-discoverySidebar-panel-muted: var(--t-pulse-gray-500);
+  --tc-discoverySidebar-panel-accent: var(--t-pulse-accent);
+  --tc-discoverySidebar-row-hover-bg: var(--t-pulse-gray-50);
 }

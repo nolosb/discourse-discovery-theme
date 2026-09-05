@@ -1,12 +1,8 @@
 html {
-  background: var(--pulse-gray-50);
+  background: var(--t-pulse-gray-50);
 
   // Pages with a sidebar switch between scrolling and not scrolling as the
   // topic list length changes; without a reserved gutter the appearing
   // scrollbar shifts the whole layout.
   scrollbar-gutter: stable;
-}
-
-.profiler-results {
-  display: none;
 }

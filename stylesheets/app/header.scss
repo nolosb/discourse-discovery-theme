@@ -1,15 +1,15 @@
 .floating-search-input {
   .search-input {
-    background: var(--pulse-gray-50);
+    background: var(--t-pulse-gray-50);
     border: none;
-    border-radius: var(--pulse-radius-xl);
+    border-radius: var(--t-pulse-radius-xl);
     box-shadow:
       inset 0 1px 3px 0 color-mix(in srgb, var(--primary) 10%, transparent),
       inset 0 1px 2px -1px color-mix(in srgb, var(--primary) 10%, transparent);
   }
 
   .search-icon .d-icon {
-    margin-top: -4px;
+    margin-top: calc(-1 * var(--t-pulse-space-xs));
   }
 }
 
@@ -17,7 +17,7 @@
 // bell and any plugin icons. Core's buttons use content-box padding and a
 // stretched, oversized icon; both are replaced here.
 .d-header-icons {
-  gap: var(--pulse-space-sm);
+  gap: var(--t-pulse-space-sm);
 
   .header-dropdown-toggle .icon,
   .header-dropdown-toggle .icon.btn {
@@ -25,8 +25,8 @@
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
-    width: var(--pulse-header-menu-width);
-    height: var(--pulse-header-menu-width);
+    width: var(--t-pulse-header-menu-width);
+    height: var(--t-pulse-header-menu-width);
     padding: 0;
   }
 
@@ -36,14 +36,14 @@
     width: 1em;
     height: 1em;
     margin: 0;
-    font-size: var(--pulse-body-size);
+    font-size: var(--t-pulse-body-size);
     line-height: 1;
     color: var(--primary-high);
   }
 }
 
 // Hide the create topic button in the navigation bar: new topic lives in
-// the sidebar's quick actions block. Core wraps the button in a
+// the sidebar's quick actions section. Core wraps the button in a
 // DComboButton, so hide the wrapper too or it keeps its flex slot and gap.
 .navigation-controls .topic-create-button__combo,
 .navigation-controls #create-topic,
@@ -62,6 +62,6 @@ html.desktop-view .d-header-icons .chat-header-icon {
 // when the menu opens.
 .user-menu.revamped .tabs-list .btn {
   box-sizing: border-box;
-  width: var(--pulse-header-menu-width);
+  width: var(--t-pulse-header-menu-width);
   justify-content: center;
 }

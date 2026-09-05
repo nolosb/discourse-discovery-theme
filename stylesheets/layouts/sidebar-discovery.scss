@@ -5,16 +5,7 @@
 // sidebar's width on top of the page width and the list keeps its size.
 #main-outlet-wrapper:has(.discovery-layout .block-panel) {
   --d-max-width: calc(
-    var(--pulse-page-width) + var(--discovery-sidebar-width) +
-      var(--discovery-sidebar-gap)
+    var(--t-pulse-page-width) + var(--tc-discoverySidebar-width) +
+      var(--tc-discoverySidebar-gap)
   );
-}
-
-// The category and tag dropdowns repeat what the space panel already shows.
-@if $hide_navbar_dropdowns == "true" {
-  .discovery-layout:has(.block-panel)
-    .navigation-container
-    .category-breadcrumb {
-    display: none;
-  }
 }

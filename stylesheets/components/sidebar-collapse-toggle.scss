@@ -4,7 +4,9 @@
 // must let the control overflow (sidebar.scss).
 .sidebar-collapse-toggle {
   position: absolute;
-  top: calc(var(--main-outlet-padding-top) + var(--pulse-new-topic-height) / 2);
+  top: calc(
+    var(--main-outlet-padding-top) + var(--t-pulse-new-topic-height) / 2
+  );
   right: 0;
   z-index: 1;
   transform: translate(50%, -50%);
@@ -14,14 +16,14 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 1.5rem;
-    height: 1.5rem;
+    width: var(--t-pulse-collapse-toggle-size);
+    height: var(--t-pulse-collapse-toggle-size);
     min-height: 0;
     padding: 0;
-    border: var(--pulse-border);
+    border: var(--t-pulse-border);
     border-radius: 50%;
-    background: var(--pulse-surface);
-    font-size: var(--pulse-xs-size);
+    background: var(--t-pulse-surface);
+    font-size: var(--t-pulse-xs-size);
     line-height: 1;
 
     .d-icon {
@@ -30,8 +32,8 @@
 
     &:hover,
     &:focus-visible {
-      background: var(--pulse-surface);
-      border-color: var(--pulse-gray-300);
+      background: var(--t-pulse-surface);
+      border-color: var(--t-pulse-gray-300);
     }
   }
 }

@@ -1,7 +1,7 @@
 .discourse-tag.box {
-  background-color: var(--pulse-gray-50);
-  padding: 4px 6px 4px 8px;
-  border-radius: var(--pulse-radius-md);
+  background-color: var(--t-pulse-gray-50);
+  padding: var(--t-pulse-space-xs) var(--t-pulse-space-sm);
+  border-radius: var(--t-pulse-radius-md);
 }
 
 .badge-category__wrapper {
