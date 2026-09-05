@@ -1,15 +1,15 @@
 {
-  "name": "Pulse",
+  "name": "Discovery",
   "component": false,
-  "license_url": "https://github.com/nolosb/discourse-pulse-theme/blob/main/LICENSE",
-  "about_url": "https://github.com/nolosb/discourse-pulse-theme",
+  "license_url": "https://github.com/nolosb/discourse-discovery-theme/blob/main/LICENSE",
+  "about_url": "https://github.com/nolosb/discourse-discovery-theme",
   "authors": "nolosb",
   "theme_version": "0.0.1",
   "minimum_discourse_version": null,
   "maximum_discourse_version": null,
   "assets": {},
   "color_schemes": {
-    "Pulse Light": {
+    "Discovery Light": {
       "primary": "222222",
       "secondary": "ffffff",
       "tertiary": "3b82f6",
@@ -23,7 +23,7 @@
       "success": "10b981",
       "love": "ef4444"
     },
-    "Pulse Dark": {
+    "Discovery Dark": {
       "primary": "e8e8e8",
       "secondary": "161616",
       "tertiary": "60a5fa",

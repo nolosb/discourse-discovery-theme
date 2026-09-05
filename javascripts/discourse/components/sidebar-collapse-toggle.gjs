@@ -6,7 +6,7 @@ import { themePrefix } from "virtual:theme";
 import bodyClass from "discourse/helpers/body-class";
 import DButton from "discourse/ui-kit/d-button";
 
-const STORE_KEY = "pulse-sidebar-collapsed";
+const STORE_KEY = "discovery-sidebar-collapsed";
 
 // Collapses the cockpit to an icon rail and back, from inside the sidebar
 // instead of the header. The state is a body class the layout stylesheets

@@ -3,15 +3,15 @@
 // core's. Overflow stays visible so the edge-mounted collapse control can
 // straddle the border.
 .sidebar-wrapper {
-  --d-sidebar-background: var(--t-pulse-surface);
-  --d-sidebar-border-color: var(--t-pulse-gray-200);
+  --d-sidebar-background: var(--t-discovery-surface);
+  --d-sidebar-border-color: var(--t-discovery-gray-200);
   --d-sidebar-section-border-color: transparent;
-  --d-sidebar-link-color: var(--t-pulse-gray-700);
-  --d-sidebar-link-icon-color: var(--t-pulse-gray-500);
-  --d-sidebar-header-color: var(--t-pulse-gray-500);
-  --d-sidebar-header-icon-color: var(--t-pulse-gray-400);
+  --d-sidebar-link-color: var(--t-discovery-gray-700);
+  --d-sidebar-link-icon-color: var(--t-discovery-gray-500);
+  --d-sidebar-header-color: var(--t-discovery-gray-500);
+  --d-sidebar-header-icon-color: var(--t-discovery-gray-400);
   --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
-    var(--t-pulse-space-md);
+    var(--t-discovery-space-md);
   overflow: visible;
 }
 
@@ -44,19 +44,19 @@
     order: -2;
   }
 
-  .sidebar-section-wrapper[data-section-name="pulse-quick-actions"] {
+  .sidebar-section-wrapper[data-section-name="discovery-quick-actions"] {
     order: -1;
-    margin-bottom: var(--t-pulse-space-sm);
-    padding-bottom: var(--t-pulse-space-sm);
-    border-bottom: var(--t-pulse-border);
+    margin-bottom: var(--t-discovery-space-sm);
+    padding-bottom: var(--t-discovery-space-sm);
+    border-bottom: var(--t-discovery-border);
 
     .sidebar-section-link-content-badge {
       color: var(--primary);
       font-weight: 700;
     }
 
-    [data-list-item-name="pulse-new"] .sidebar-section-link-content-badge {
-      color: var(--t-pulse-accent);
+    [data-list-item-name="discovery-new"] .sidebar-section-link-content-badge {
+      color: var(--t-discovery-accent);
     }
   }
 }

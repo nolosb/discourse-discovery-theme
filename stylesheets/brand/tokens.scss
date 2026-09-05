@@ -1,45 +1,45 @@
 :root {
   // Surface
-  --t-pulse-surface: var(--secondary);
-  --t-pulse-border: 1px solid var(--t-pulse-gray-200);
+  --t-discovery-surface: var(--secondary);
+  --t-discovery-border: 1px solid var(--t-discovery-gray-200);
 
   // Typography
-  --t-pulse-h3-size: 1.25rem; // 20px
-  --t-pulse-h4-size: 1.125rem; // 18px
-  --t-pulse-body-size: 1rem; // 16px
-  --t-pulse-small-size: 0.875rem; // 14px
-  --t-pulse-xs-size: 0.75rem; // 12px
-  --t-pulse-2xs-size: 0.625rem; // 10px — count badges in the collapsed rail
-  --t-pulse-meta-size: 0.875rem; // 14px — one size for all meta data
+  --t-discovery-h3-size: 1.25rem; // 20px
+  --t-discovery-h4-size: 1.125rem; // 18px
+  --t-discovery-body-size: 1rem; // 16px
+  --t-discovery-small-size: 0.875rem; // 14px
+  --t-discovery-xs-size: 0.75rem; // 12px
+  --t-discovery-2xs-size: 0.625rem; // 10px — count badges in the collapsed rail
+  --t-discovery-meta-size: 0.875rem; // 14px — one size for all meta data
 
   // Route core meta text through the shared meta size:
   // tags and topic list stats match category badges
-  --d-tag-font-size: var(--t-pulse-meta-size);
-  --d-topic-list-data-font-size: var(--t-pulse-meta-size);
+  --d-tag-font-size: var(--t-discovery-meta-size);
+  --d-topic-list-data-font-size: var(--t-discovery-meta-size);
 
   // Neutral grays, mapped to the scheme-generated primary scale
   // so they follow the active (light/dark) color scheme
-  --t-pulse-gray-50: var(--primary-50);
-  --t-pulse-gray-200: var(--primary-200);
-  --t-pulse-gray-300: var(--primary-300);
-  --t-pulse-gray-400: var(--primary-400);
-  --t-pulse-gray-500: var(--primary-500);
-  --t-pulse-gray-700: var(--primary-700);
+  --t-discovery-gray-50: var(--primary-50);
+  --t-discovery-gray-200: var(--primary-200);
+  --t-discovery-gray-300: var(--primary-300);
+  --t-discovery-gray-400: var(--primary-400);
+  --t-discovery-gray-500: var(--primary-500);
+  --t-discovery-gray-700: var(--primary-700);
 
   // Online presence
-  --t-pulse-green: var(--success);
+  --t-discovery-green: var(--success);
 
   // Spacing
-  --t-pulse-space-2xs: 0.125rem; // 2px
-  --t-pulse-space-xs: 0.25rem; // 4px
-  --t-pulse-space-sm: 0.5rem; // 8px
-  --t-pulse-space-md: 1rem; // 16px
-  --t-pulse-space-lg: 1.5rem; // 24px
+  --t-discovery-space-2xs: 0.125rem; // 2px
+  --t-discovery-space-xs: 0.25rem; // 4px
+  --t-discovery-space-sm: 0.5rem; // 8px
+  --t-discovery-space-md: 1rem; // 16px
+  --t-discovery-space-lg: 1.5rem; // 24px
 
   // Border radius
-  --t-pulse-radius-sm: 0.375rem; // 6px
-  --t-pulse-radius-md: 0.5rem; // 8px
-  --t-pulse-radius-xl: 1rem; // 16px
+  --t-discovery-radius-sm: 0.375rem; // 6px
+  --t-discovery-radius-md: 0.5rem; // 8px
+  --t-discovery-radius-xl: 1rem; // 16px
 
   // Core mixes tertiary toward the background for badges on light schemes;
   // the theme's blue holds up at full strength, so use it everywhere
@@ -51,53 +51,53 @@
   // logo leaves for core's sidebar toggle on mobile; the logo offset is the
   // measured difference between the sidebar width and the header's logo
   // column that keeps the logo on the sidebar's inner edge
-  --t-pulse-header-menu-width: 2.75rem;
-  --t-pulse-header-search-width: 24rem;
-  --t-pulse-header-toggle-width: 3.75rem;
-  --t-pulse-header-logo-offset: 0.6875rem; // 11px
+  --t-discovery-header-menu-width: 2.75rem;
+  --t-discovery-header-search-width: 24rem;
+  --t-discovery-header-toggle-width: 3.75rem;
+  --t-discovery-header-logo-offset: 0.6875rem; // 11px
 
   // Sidebar: the new topic button's height, shared with the collapse
   // control so the control can centre on it; the control's own size; the
   // width of the icon rail the sidebar collapses to
-  --t-pulse-new-topic-height: 2.5rem;
-  --t-pulse-collapse-toggle-size: 1.5rem;
-  --t-pulse-sidebar-rail-width: 4.5rem;
+  --t-discovery-new-topic-height: 2.5rem;
+  --t-discovery-collapse-toggle-size: 1.5rem;
+  --t-discovery-sidebar-rail-width: 4.5rem;
 
   // Page and sidebar widths; core reads them through its own variables
-  --t-pulse-page-width: 1000px;
-  --t-pulse-sidebar-width: 18rem;
-  --d-max-width: var(--t-pulse-page-width);
-  --d-sidebar-width: var(--t-pulse-sidebar-width);
+  --t-discovery-page-width: 1000px;
+  --t-discovery-sidebar-width: 18rem;
+  --d-max-width: var(--t-discovery-page-width);
+  --d-sidebar-width: var(--t-discovery-sidebar-width);
 
   // Accent for counts and active states, shared with both components below
-  --t-pulse-accent: var(--tertiary);
+  --t-discovery-accent: var(--tertiary);
 
   // Sidebar User Menu component: the identity group at the sidebar bottom.
-  --tc-sidebarUserMenu-bg: var(--t-pulse-gray-50);
-  --tc-sidebarUserMenu-border: var(--t-pulse-border);
-  --tc-sidebarUserMenu-padding: var(--t-pulse-space-md);
-  --tc-sidebarUserMenu-radius: var(--t-pulse-radius-md);
-  --tc-sidebarUserMenu-muted: var(--t-pulse-gray-500);
-  --tc-sidebarUserMenu-accent: var(--t-pulse-accent);
-  --tc-sidebarUserMenu-online: var(--t-pulse-green);
-  --tc-sidebarUserMenu-text-size: var(--t-pulse-body-size);
-  --tc-sidebarUserMenu-meta-size: var(--t-pulse-meta-size);
-  --tc-sidebarUserMenu-items-size: var(--t-pulse-small-size);
-  --tc-sidebarUserMenu-icon-size: var(--t-pulse-small-size);
-  --tc-sidebarUserMenu-bell-size: var(--t-pulse-body-size);
+  --tc-sidebarUserMenu-bg: var(--t-discovery-gray-50);
+  --tc-sidebarUserMenu-border: var(--t-discovery-border);
+  --tc-sidebarUserMenu-padding: var(--t-discovery-space-md);
+  --tc-sidebarUserMenu-radius: var(--t-discovery-radius-md);
+  --tc-sidebarUserMenu-muted: var(--t-discovery-gray-500);
+  --tc-sidebarUserMenu-accent: var(--t-discovery-accent);
+  --tc-sidebarUserMenu-online: var(--t-discovery-green);
+  --tc-sidebarUserMenu-text-size: var(--t-discovery-body-size);
+  --tc-sidebarUserMenu-meta-size: var(--t-discovery-meta-size);
+  --tc-sidebarUserMenu-items-size: var(--t-discovery-small-size);
+  --tc-sidebarUserMenu-icon-size: var(--t-discovery-small-size);
+  --tc-sidebarUserMenu-bell-size: var(--t-discovery-body-size);
 
   // Discovery Sidebar component: restyle its panels from the tokens above.
   // Change a value here and every panel follows.
-  --tc-discoverySidebar-width: var(--t-pulse-sidebar-width);
-  --tc-discoverySidebar-gap: var(--t-pulse-space-lg);
-  --tc-discoverySidebar-panel-gap: var(--t-pulse-space-md);
-  --tc-discoverySidebar-panel-bg: var(--t-pulse-surface);
-  --tc-discoverySidebar-panel-border: var(--t-pulse-border);
+  --tc-discoverySidebar-width: var(--t-discovery-sidebar-width);
+  --tc-discoverySidebar-gap: var(--t-discovery-space-lg);
+  --tc-discoverySidebar-panel-gap: var(--t-discovery-space-md);
+  --tc-discoverySidebar-panel-bg: var(--t-discovery-surface);
+  --tc-discoverySidebar-panel-border: var(--t-discovery-border);
   --tc-discoverySidebar-panel-radius: var(--d-border-radius-large);
-  --tc-discoverySidebar-panel-padding: var(--t-pulse-space-md);
-  --tc-discoverySidebar-panel-title-size: var(--t-pulse-body-size);
-  --tc-discoverySidebar-panel-meta-size: var(--t-pulse-meta-size);
-  --tc-discoverySidebar-panel-muted: var(--t-pulse-gray-500);
-  --tc-discoverySidebar-panel-accent: var(--t-pulse-accent);
-  --tc-discoverySidebar-row-hover-bg: var(--t-pulse-gray-50);
+  --tc-discoverySidebar-panel-padding: var(--t-discovery-space-md);
+  --tc-discoverySidebar-panel-title-size: var(--t-discovery-body-size);
+  --tc-discoverySidebar-panel-meta-size: var(--t-discovery-meta-size);
+  --tc-discoverySidebar-panel-muted: var(--t-discovery-gray-500);
+  --tc-discoverySidebar-panel-accent: var(--t-discovery-accent);
+  --tc-discoverySidebar-row-hover-bg: var(--t-discovery-gray-50);
 }

@@ -5,7 +5,7 @@
 .sidebar-collapse-toggle {
   position: absolute;
   top: calc(
-    var(--main-outlet-padding-top) + var(--t-pulse-new-topic-height) / 2
+    var(--main-outlet-padding-top) + var(--t-discovery-new-topic-height) / 2
   );
   right: 0;
   z-index: 1;
@@ -16,14 +16,14 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: var(--t-pulse-collapse-toggle-size);
-    height: var(--t-pulse-collapse-toggle-size);
+    width: var(--t-discovery-collapse-toggle-size);
+    height: var(--t-discovery-collapse-toggle-size);
     min-height: 0;
     padding: 0;
-    border: var(--t-pulse-border);
+    border: var(--t-discovery-border);
     border-radius: 50%;
-    background: var(--t-pulse-surface);
-    font-size: var(--t-pulse-xs-size);
+    background: var(--t-discovery-surface);
+    font-size: var(--t-discovery-xs-size);
     line-height: 1;
 
     .d-icon {
@@ -32,8 +32,8 @@
 
     &:hover,
     &:focus-visible {
-      background: var(--t-pulse-surface);
-      border-color: var(--t-pulse-gray-300);
+      background: var(--t-discovery-surface);
+      border-color: var(--t-discovery-gray-300);
     }
   }
 }

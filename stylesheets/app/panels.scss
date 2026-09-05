@@ -28,11 +28,11 @@ div.edit-category,
 .tags-page {
   .list-container:not(:has(.topic-list.--grid-cards)) {
     @include panel;
-    margin-block-end: var(--t-pulse-space-lg);
+    margin-block-end: var(--t-discovery-space-lg);
 
     // same inset as the sidebar panels; the first and last cells sit flush
     // with the inner edge so row dividers and text share one left edge
-    padding: var(--t-pulse-space-md);
+    padding: var(--t-discovery-space-md);
 
     --d-topic-list-data-padding-inline-start: 0;
     --d-topic-list-data-padding-inline-end: 0;

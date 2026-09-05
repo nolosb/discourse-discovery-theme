@@ -9,21 +9,21 @@ html.desktop-view {
 }
 
 body.sidebar-collapsed {
-  --d-sidebar-width: var(--t-pulse-sidebar-rail-width);
+  --d-sidebar-width: var(--t-discovery-sidebar-rail-width);
 
   // the header's logo column normally mirrors the sidebar width; the rail is
   // too narrow for the logo, so the column takes the logo's own width
   .d-header > .wrap .contents {
     grid-template-columns:
       auto
-      minmax(0, var(--t-pulse-header-search-width))
+      minmax(0, var(--t-discovery-header-search-width))
       1fr
       auto;
   }
 
   .sidebar-wrapper {
     --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
-      var(--t-pulse-space-sm);
+      var(--t-discovery-space-sm);
   }
 
   // new topic: a square with the icon centred; the icon keeps a label margin
@@ -33,7 +33,7 @@ body.sidebar-collapsed {
     justify-content: center;
 
     &__button {
-      width: var(--t-pulse-new-topic-height);
+      width: var(--t-discovery-new-topic-height);
       padding-inline: 0;
     }
 
@@ -53,7 +53,7 @@ body.sidebar-collapsed {
     --tc-sidebarUserMenu-avatar-size-expanded: var(
       --tc-sidebarUserMenu-avatar-size
     );
-    padding-inline: var(--t-pulse-space-sm);
+    padding-inline: var(--t-discovery-space-sm);
 
     &__toggle {
       display: none;
@@ -82,13 +82,13 @@ body.sidebar-collapsed {
   }
 
   // everything with text goes; quick actions stay as icons
-  .sidebar-section-wrapper:not([data-section-name="pulse-quick-actions"]),
+  .sidebar-section-wrapper:not([data-section-name="discovery-quick-actions"]),
   .sidebar-footer-wrapper,
   .sidebar__panel-switch-button {
     display: none;
   }
 
-  .sidebar-section-wrapper[data-section-name="pulse-quick-actions"] {
+  .sidebar-section-wrapper[data-section-name="discovery-quick-actions"] {
     .sidebar-section-link {
       justify-content: center;
       padding-inline: 0;
@@ -105,8 +105,8 @@ body.sidebar-collapsed {
     .sidebar-section-link-content-badge {
       position: absolute;
       top: 0;
-      right: var(--t-pulse-space-xs);
-      font-size: var(--t-pulse-2xs-size);
+      right: var(--t-discovery-space-xs);
+      font-size: var(--t-discovery-2xs-size);
     }
   }
 }

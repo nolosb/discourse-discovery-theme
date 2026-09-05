@@ -47,7 +47,7 @@ export default apiInitializer((api) => {
     api.addSidebarSection(
       (BaseCustomSidebarSection, BaseCustomSidebarSectionLink) => {
         class NewLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-new";
+          name = "discovery-new";
           route = "discovery.new";
           prefixType = "icon";
           prefixValue = "eye";
@@ -62,7 +62,7 @@ export default apiInitializer((api) => {
         }
 
         class MessagesLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-messages";
+          name = "discovery-messages";
           route = "userPrivateMessages.user";
           model = currentUser;
           prefixType = "icon";
@@ -79,7 +79,7 @@ export default apiInitializer((api) => {
         }
 
         class DraftsLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-drafts";
+          name = "discovery-drafts";
           route = "userActivity.drafts";
           model = currentUser;
           prefixType = "icon";
@@ -93,7 +93,7 @@ export default apiInitializer((api) => {
         }
 
         class BookmarksLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-bookmarks";
+          name = "discovery-bookmarks";
           route = "userActivity.bookmarks";
           model = currentUser;
           prefixType = "icon";
@@ -103,7 +103,7 @@ export default apiInitializer((api) => {
         }
 
         return class QuickActionsSection extends BaseCustomSidebarSection {
-          name = "pulse-quick-actions";
+          name = "discovery-quick-actions";
           hideSectionHeader = true;
           text = "";
 
@@ -132,7 +132,7 @@ export default apiInitializer((api) => {
     api.addSidebarSection(
       (BaseCustomSidebarSection, BaseCustomSidebarSectionLink) => {
         class TopicsLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-topics";
+          name = "discovery-topics";
           route = "discovery.latest";
           prefixType = "icon";
           prefixValue = "list";
@@ -141,7 +141,7 @@ export default apiInitializer((api) => {
         }
 
         class GroupsLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-groups";
+          name = "discovery-groups";
           route = "groups.index";
           prefixType = "icon";
           prefixValue = "user-group";
@@ -150,7 +150,7 @@ export default apiInitializer((api) => {
         }
 
         class UsersLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-users";
+          name = "discovery-users";
           route = "users";
           prefixType = "icon";
           prefixValue = "users";
@@ -159,7 +159,7 @@ export default apiInitializer((api) => {
         }
 
         return class SiteSection extends BaseCustomSidebarSection {
-          name = "pulse-site";
+          name = "discovery-site";
 
           get text() {
             return site.title || i18n(themePrefix("site.title"));
@@ -204,7 +204,7 @@ export default apiInitializer((api) => {
     api.addSidebarSection(
       (BaseCustomSidebarSection, BaseCustomSidebarSectionLink) => {
         class ChannelsLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-chat-channels";
+          name = "discovery-chat-channels";
           route = "chat.channels";
           prefixType = "icon";
           prefixValue = "hashtag";
@@ -217,7 +217,7 @@ export default apiInitializer((api) => {
         }
 
         class DirectMessagesLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-chat-direct-messages";
+          name = "discovery-chat-direct-messages";
           route = "chat.direct-messages";
           prefixType = "icon";
           prefixValue = "d-chat";
@@ -234,7 +234,7 @@ export default apiInitializer((api) => {
         }
 
         return class ChatSection extends BaseCustomSidebarSection {
-          name = "pulse-chat";
+          name = "discovery-chat";
 
           get text() {
             return chatConfig.title || i18n(themePrefix("chat.title"));
@@ -288,7 +288,7 @@ export default apiInitializer((api) => {
     api.addSidebarSection(
       (BaseCustomSidebarSection, BaseCustomSidebarSectionLink) => {
         class AssignedLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-assigned";
+          name = "discovery-assigned";
           href = getURL(`/u/${currentUser.username_lower}/activity/assigned`);
           prefixType = "icon";
           prefixValue = "user-plus";
@@ -301,7 +301,7 @@ export default apiInitializer((api) => {
         }
 
         class ReviewLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-review";
+          name = "discovery-review";
           route = "review";
           prefixType = "icon";
           prefixValue = "flag";
@@ -314,7 +314,7 @@ export default apiInitializer((api) => {
         }
 
         class AdminLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-admin";
+          name = "discovery-admin";
           route = "admin";
           prefixType = "icon";
           prefixValue = "wrench";
@@ -323,7 +323,7 @@ export default apiInitializer((api) => {
         }
 
         class InviteLink extends BaseCustomSidebarSectionLink {
-          name = "pulse-invite";
+          name = "discovery-invite";
           route = "new-invite";
           prefixType = "icon";
           prefixValue = "paper-plane";
@@ -332,7 +332,7 @@ export default apiInitializer((api) => {
         }
 
         return class StaffSection extends BaseCustomSidebarSection {
-          name = "pulse-staff";
+          name = "discovery-staff";
 
           get text() {
             return staff.title || i18n(themePrefix("staff.title"));

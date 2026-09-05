@@ -1,11 +1,11 @@
 // The discovery sidebar itself comes from the Discovery Sidebar component;
-// this file only fits it to the Pulse page.
+// this file only fits it to the Discovery page.
 //
 // The sidebar sits inside the page column, so pages with a panel get the
 // sidebar's width on top of the page width and the list keeps its size.
 #main-outlet-wrapper:has(.discovery-layout .block-panel) {
   --d-max-width: calc(
-    var(--t-pulse-page-width) + var(--tc-discoverySidebar-width) +
+    var(--t-discovery-page-width) + var(--tc-discoverySidebar-width) +
       var(--tc-discoverySidebar-gap)
   );
 }

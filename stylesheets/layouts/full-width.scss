@@ -20,7 +20,11 @@
 }
 
 .d-header #site-text-logo {
-  font-size: clamp(var(--t-pulse-body-size), 2.5vw, var(--t-pulse-h3-size));
+  font-size: clamp(
+    var(--t-discovery-body-size),
+    2.5vw,
+    var(--t-discovery-h3-size)
+  );
 
   .has-sidebar-page & {
     white-space: wrap;
@@ -98,11 +102,11 @@
       grid-template-areas: "logo search . panel";
       grid-template-columns:
         auto
-        minmax(0, var(--t-pulse-header-search-width))
+        minmax(0, var(--t-discovery-header-search-width))
         1fr
         auto;
       align-items: center;
-      gap: var(--t-pulse-space-sm);
+      gap: var(--t-discovery-space-sm);
 
       .d-header-mode {
         grid-area: search;
@@ -115,8 +119,8 @@
 
       .has-sidebar-page & {
         grid-template-columns:
-          calc(var(--d-sidebar-width) - var(--t-pulse-header-logo-offset))
-          minmax(0, var(--t-pulse-header-search-width))
+          calc(var(--d-sidebar-width) - var(--t-discovery-header-logo-offset))
+          minmax(0, var(--t-discovery-header-search-width))
           1fr
           auto;
 
@@ -146,10 +150,10 @@
   // starts at the page inset; mobile keeps the toggle and leaves room for it
   .home-logo-wrapper-outlet {
     grid-area: logo;
-    margin-inline: var(--t-pulse-space-md) var(--t-pulse-space-sm);
+    margin-inline: var(--t-discovery-space-md) var(--t-discovery-space-sm);
 
     html.mobile-view & {
-      margin-inline-start: var(--t-pulse-header-toggle-width);
+      margin-inline-start: var(--t-discovery-header-toggle-width);
     }
     display: flex;
     overflow: visible;
@@ -167,7 +171,7 @@
 
 .extra-info-wrapper {
   grid-area: search;
-  max-width: var(--t-pulse-header-search-width);
+  max-width: var(--t-discovery-header-search-width);
   width: 100%;
   box-sizing: border-box;
   padding: 0;

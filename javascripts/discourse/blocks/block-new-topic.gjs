@@ -9,7 +9,7 @@ import { instancesFor } from "../lib/block-instances";
 
 // The one primary action of the cockpit, standing apart at the top: opens
 // the composer with the current category and tags, or the open draft.
-@block("theme:pulse:new-topic", {
+@block("theme:discovery:new-topic", {
   description: "The new topic button at the top of the left sidebar",
   args: {
     placement: { type: "string", enum: ["sidebar"], required: true },
