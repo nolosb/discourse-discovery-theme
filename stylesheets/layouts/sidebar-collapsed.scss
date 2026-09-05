@@ -46,8 +46,13 @@ body.sidebar-collapsed {
     }
   }
 
-  // bottom group (Sidebar User Menu component): avatar and icon rows only
+  // bottom group (Sidebar User Menu component): avatar and icon rows only.
+  // The rail has no room for the larger open-state avatar, so it stays at
+  // the compact size whether the menu is open or closed.
   .sidebar-user-menu {
+    --tc-sidebarUserMenu-avatar-size-expanded: var(
+      --tc-sidebarUserMenu-avatar-size
+    );
     padding-inline: var(--t-pulse-space-sm);
 
     &__toggle {
