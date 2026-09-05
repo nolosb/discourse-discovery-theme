@@ -13,8 +13,33 @@
   }
 }
 
+// Header icons share one box, one size and one tone: the search button, the
+// bell and any plugin icons. Core's buttons use content-box padding and a
+// stretched, oversized icon; both are replaced here.
 .d-header-icons {
   gap: var(--pulse-space-sm);
+
+  .header-dropdown-toggle .icon,
+  .header-dropdown-toggle .icon.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: var(--pulse-header-menu-width);
+    height: var(--pulse-header-menu-width);
+    padding: 0;
+  }
+
+  .header-dropdown-toggle .icon .d-icon,
+  .header-dropdown-toggle .icon.btn .d-icon {
+    display: block;
+    width: 1em;
+    height: 1em;
+    margin: 0;
+    font-size: var(--pulse-body-size);
+    line-height: 1;
+    color: var(--primary-high);
+  }
 }
 
 // Hide the create topic button in the navigation bar: new topic lives in
@@ -40,17 +65,6 @@ html.desktop-view .d-header-icons .chat-header-icon {
   img.avatar,
   .user-status-background {
     display: none;
-  }
-
-  .header-notifications-icon {
-    font-size: var(--pulse-body-size);
-    color: var(--primary-high);
-  }
-
-  .icon {
-    box-sizing: border-box;
-    width: var(--pulse-header-menu-width);
-    height: var(--pulse-header-menu-width);
   }
 }
 
