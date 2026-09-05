@@ -85,25 +85,43 @@ en:
                   description:
                     label: "Description"
       user:
-        description: "The user block at the top of the left sidebar: avatar, name, title and unread notifications. Anonymous visitors see login and signup instead."
+        description: "The profile at the bottom of the left sidebar: avatar with online dot, name and title, a summary line, and badges and stats when opened. Anonymous visitors see login and signup instead."
         schema:
           properties:
             placement:
               label: "Placement"
-              description: "Where this block renders. Choose none to disable it."
+              description: "Where this profile renders. Choose none to disable it."
             show_title:
               label: "Show user title"
+              description: "Falls back to the trust level when the user has no title."
+            show_presence:
+              label: "Show online dot"
+              description: "A dot on the avatar shows and toggles online presence."
+            show_badges:
+              label: "Show badges"
+              description: "Up to three featured badges beside the avatar, with a link to the rest."
             show_notifications:
               label: "Show unread notifications"
+            show_stats:
+              label: "Show stats"
+              description: "Topics, replies and likes received from the user's summary."
+      new_topic:
+        description: "The new topic button at the top of the left sidebar."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this button renders. Choose none to disable it."
       quick_actions:
-        description: "The user's shortcuts under the user block: new topic, drafts, bookmarks, messages and assignments. Logged-in users only."
+        description: "The user's shortcuts under the new topic button: new, messages, drafts and bookmarks. Logged-in users only."
         schema:
           properties:
             placement:
               label: "Placement"
               description: "Where this block renders. Choose none to disable it."
-            show_new_topic:
-              label: "Show new topic"
+            show_new:
+              label: "Show new"
+              description: "With the number of new topics."
             show_drafts:
               label: "Show drafts"
               description: "With the number of open drafts."
@@ -112,17 +130,111 @@ en:
             show_messages:
               label: "Show messages"
               description: "With the number of new and unread messages. Hidden when the user cannot send messages."
+      staff:
+        description: "The staff section in the left sidebar: review queue with its count, assigned topics with their count, admin, and invite. Each link also follows the user's own permissions; the section hides when none apply."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this section renders. Choose none to disable it."
+            title:
+              label: "Title"
+              description: "Section heading. Leave empty for \"Staff\"."
+            show_review:
+              label: "Show review"
             show_assigned:
               label: "Show assigned"
-              description: "Only when the assign plugin is enabled and the user can be assigned."
+              description: "With the number of open assignments. Only when the assign plugin is enabled and the user can be assigned."
+            show_admin:
+              label: "Show admin"
+            show_invite:
+              label: "Show invite"
+      site:
+        description: "The site section in the left sidebar: topics, groups and the user directory. Shown to everyone, including visitors."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this section renders. Choose none to disable it."
+            title:
+              label: "Title"
+              description: "Section heading. Leave empty for \"Site\"."
+            show_topics:
+              label: "Show topics"
+            show_groups:
+              label: "Show groups"
+              description: "Only when the group directory is enabled."
+            show_users:
+              label: "Show users"
+              description: "Only when the user directory is enabled."
+      chat:
+        description: "The chat section in the left sidebar: channels and direct messages as links into chat, with unread counts. Only when chat is enabled for the user."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this section renders. Choose none to disable it."
+            title:
+              label: "Title"
+              description: "Section heading. Leave empty for \"Chat\"."
+            show_channels:
+              label: "Show channels"
+            show_direct_messages:
+              label: "Show direct messages"
+              description: "Only when the user can access direct messages."
+      user_actions:
+        description: "The account menu that unfolds under the profile at the bottom of the left sidebar: status, online, pause notifications, preferences and log out."
+        schema:
+          properties:
+            placement:
+              label: "Placement"
+              description: "Where this menu renders. Choose none to disable it."
+            show_status:
+              label: "Show status"
+              description: "The user's custom status; clicking it opens the status dialog. Needs user status enabled on the site."
+            show_presence:
+              label: "Show online switch"
+            show_do_not_disturb:
+              label: "Show pause notifications switch"
+            show_preferences:
+              label: "Show preferences"
+            show_log_out:
+              label: "Show log out"
+  user_actions:
+    preferences: "Preferences"
+  sidebar:
+    collapse: "Collapse sidebar"
+    expand: "Expand sidebar"
+  site:
+    title: "Site"
+    topics: "Topics"
+    groups: "Groups"
+    users: "Users"
+  chat:
+    title: "Chat"
+    channels: "Channels"
+    direct_messages: "Direct messages"
+  staff:
+    title: "Staff"
+    review: "Review"
+    assigned: "Assigned"
+    admin: "Admin"
+    invite: "Invite"
   quick_actions:
+    new: "New"
     drafts: "Drafts"
     bookmarks: "Bookmarks"
     messages: "Messages"
-    assigned: "Assigned"
   user:
     log_in: "Log in"
     sign_up: "Sign up"
+    no_status: "no status"
+    show_menu: "Show account menu"
+    hide_menu: "Hide account menu"
+    stats:
+      topics: "Topics"
+      replies: "Replies"
+      likes: "Likes"
     unread_notifications:
       one: "%{count} unread"
       other: "%{count} unread"

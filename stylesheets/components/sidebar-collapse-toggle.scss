@@ -1,0 +1,37 @@
+// A small round control that straddles the sidebar's right edge, centred on
+// the new topic button, so it takes no row of its own. The button starts at
+// the sections' top padding and has a fixed height (tokens.scss); the sidebar
+// must let the control overflow (sidebar.scss).
+.sidebar-collapse-toggle {
+  position: absolute;
+  top: calc(var(--main-outlet-padding-top) + var(--pulse-new-topic-height) / 2);
+  right: 0;
+  z-index: 1;
+  transform: translate(50%, -50%);
+
+  &__button {
+    --d-button-flat-icon-color: var(--d-sidebar-link-icon-color);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    min-height: 0;
+    padding: 0;
+    border: var(--pulse-border);
+    border-radius: 50%;
+    background: var(--pulse-surface);
+    font-size: var(--pulse-xs-size);
+    line-height: 1;
+
+    .d-icon {
+      margin: 0;
+    }
+
+    &:hover,
+    &:focus-visible {
+      background: var(--pulse-surface);
+      border-color: var(--pulse-gray-300);
+    }
+  }
+}

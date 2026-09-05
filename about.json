@@ -12,7 +12,7 @@
     "Pulse Light": {
       "primary": "222222",
       "secondary": "ffffff",
-      "tertiary": "222222",
+      "tertiary": "3b82f6",
       "quaternary": "8b5cf6",
       "header_background": "ffffff",
       "header_primary": "1a1a1a",
@@ -26,7 +26,7 @@
     "Pulse Dark": {
       "primary": "e8e8e8",
       "secondary": "161616",
-      "tertiary": "e8e8e8",
+      "tertiary": "60a5fa",
       "quaternary": "8b5cf6",
       "header_background": "161616",
       "header_primary": "e8e8e8",
@@ -41,7 +41,9 @@
   "modifiers": {
     "svg_icons": [
       "trophy",
-      "compass"
+      "compass",
+      "far-face-smile",
+      "far-circle-dot"
     ]
   },
   "learn_more": "https://meta.discourse.org/t/beginners-guide-to-using-discourse-themes/91966"

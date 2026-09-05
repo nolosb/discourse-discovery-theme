@@ -2,33 +2,29 @@
   --d-sidebar-width: 18rem;
 }
 
+// White sidebar on the gray page; the bottom identity group is the one
+// shaded surface (sidebar-user.scss). Active and hover states are core's.
 .sidebar-wrapper {
-  --d-sidebar-background: transparent;
+  --d-sidebar-background: var(--pulse-surface);
   --d-sidebar-border-color: var(--pulse-gray-200);
   --d-sidebar-section-border-color: transparent;
-  --d-sidebar-highlight-background: var(--pulse-gray-100);
-  --d-sidebar-highlight-color: var(--primary);
-  --d-sidebar-active-background: var(--pulse-surface);
-  --d-sidebar-active-color: var(--primary);
-  --d-sidebar-active-icon-color: var(--primary);
-  --d-sidebar-active-font-weight: 600;
   --d-sidebar-link-color: var(--pulse-gray-700);
   --d-sidebar-link-icon-color: var(--pulse-gray-500);
   --d-sidebar-header-color: var(--pulse-gray-500);
   --d-sidebar-header-icon-color: var(--pulse-gray-400);
   --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
     var(--pulse-space-md);
-  --d-sidebar-width: 18rem;
 }
 
-.sidebar-section-link-wrapper .sidebar-section-link.active {
-  box-shadow:
-    0 1px 3px 0 color-mix(in srgb, var(--primary) 10%, transparent),
-    0 1px 2px -1px color-mix(in srgb, var(--primary) 10%, transparent);
-}
+// The footer joins the bottom group: same gray, its own border above,
+// and no scroll fade.
+.sidebar-footer-wrapper {
+  background: var(--pulse-gray-50);
+  border-top: var(--pulse-border);
 
-.sidebar-footer-wrapper .sidebar-footer-container::before {
-  display: none;
+  .sidebar-footer-container::before {
+    display: none;
+  }
 }
 
 // The left sidebar is the user's cockpit, built from blocks and API sections.
@@ -38,4 +34,46 @@
 .sidebar-section-wrapper[data-section-name="categories"],
 .sidebar-section-wrapper[data-section-name="tags"] {
   display: none;
+}
+
+// The chat section is the way into chat; the chat panel keeps its forum
+// button as the way back.
+.sidebar__panel-switch-button[data-key="chat"] {
+  display: none;
+}
+
+// let the edge-mounted collapse control overflow the sidebar
+.sidebar-wrapper {
+  overflow: visible;
+}
+
+#d-sidebar {
+  position: relative;
+  overflow-x: visible;
+}
+
+// Quick actions are a core API section (sidebar-sections.gjs), which core
+// renders after the user's own sections; the sections column is a flex
+// column, so order pulls it up under the new topic button. A rule closes it
+// off from the sections below, and the New count reads in the accent.
+.sidebar-sections {
+  .sidebar-blocks {
+    order: -2;
+  }
+
+  .sidebar-section-wrapper[data-section-name="pulse-quick-actions"] {
+    order: -1;
+    margin-bottom: var(--pulse-space-sm);
+    padding-bottom: var(--pulse-space-sm);
+    border-bottom: var(--pulse-border);
+
+    .sidebar-section-link-content-badge {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    [data-list-item-name="pulse-new"] .sidebar-section-link-content-badge {
+      color: var(--pulse-panel-accent);
+    }
+  }
 }

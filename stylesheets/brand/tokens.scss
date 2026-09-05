@@ -53,6 +53,18 @@
   --pulse-radius-lg: 0.75rem; // 12px
   --pulse-radius-xl: 1rem; // 16px
 
+  // Core mixes tertiary toward the background for badges on light schemes;
+  // the theme's blue holds up at full strength, so use it everywhere
+  --tertiary-med-or-tertiary: var(--tertiary);
+
+  // Header: the notifications button and the user menu's tab column share
+  // one width so the bell sits over its tab when the menu opens
+  --pulse-header-menu-width: 2.75rem;
+
+  // Sidebar: the new topic button's height, shared with the collapse
+  // control so the control can centre on it
+  --pulse-new-topic-height: 2.5rem;
+
   // Page
   --pulse-page-width: 1000px;
 
@@ -68,6 +80,6 @@
   --pulse-panel-title-size: var(--pulse-body-size);
   --pulse-panel-text-size: var(--pulse-small-size);
   --pulse-panel-muted: var(--pulse-gray-500);
-  --pulse-panel-accent: var(--pulse-purple);
+  --pulse-panel-accent: var(--tertiary);
   --pulse-mark-size: 1.25rem;
 }

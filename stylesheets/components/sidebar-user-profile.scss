@@ -1,0 +1,242 @@
+// The profile part of the bottom group: avatar with presence dot, name and
+// title, then the status row.
+.sidebar-user-profile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pulse-space-sm);
+
+  &__row {
+    display: flex;
+    align-items: center;
+    gap: var(--pulse-space-sm);
+    min-width: 0;
+    padding-inline-end: 2rem; // room for the group's chevron
+  }
+
+  &__avatar-wrap {
+    position: relative;
+    flex-shrink: 0;
+    display: inline-flex;
+  }
+
+  // closed: a compact avatar; open: a larger one with the badges beside it
+  &__avatar .avatar {
+    display: block;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--pulse-radius-md);
+
+    .--expanded & {
+      width: 3.5rem;
+      height: 3.5rem;
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--pulse-space-xs);
+    min-width: 0;
+  }
+
+  // closed: "Online · status" with the status emoji, or "no status"
+  &__summary {
+    display: flex;
+    align-items: center;
+    gap: var(--pulse-space-xs);
+    min-width: 0;
+    color: var(--pulse-gray-500);
+    font-size: var(--pulse-xs-size);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    .emoji {
+      width: 1em;
+      height: 1em;
+    }
+
+    &.is-set {
+      color: var(--pulse-gray-700);
+    }
+  }
+
+  &__presence-text,
+  &__dot {
+    color: var(--pulse-gray-500);
+  }
+
+  // featured badges as small tiles, tinted by badge type, plus the rest
+  &__badges {
+    display: flex;
+    align-items: center;
+    gap: var(--pulse-space-xs);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__badge {
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: var(--pulse-radius-sm);
+      color: var(--secondary);
+      font-size: var(--pulse-xs-size);
+    }
+
+    img {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    &.--gold a {
+      background: var(--gold);
+    }
+
+    &.--silver a {
+      background: var(--silver);
+    }
+
+    &.--bronze a {
+      background: var(--bronze);
+    }
+
+    &.--more a {
+      width: auto;
+      padding-inline: var(--pulse-space-xs);
+      color: var(--pulse-gray-500);
+      font-weight: 600;
+    }
+  }
+
+  // presence: a dot on the avatar's corner, green when online
+  &__presence {
+    position: absolute;
+    right: -0.125rem;
+    bottom: -0.125rem;
+    width: 0.875rem;
+    height: 0.875rem;
+    padding: 0;
+    border: 2px solid var(--pulse-surface);
+    border-radius: 50%;
+    background: var(--pulse-gray-400);
+    z-index: 1;
+    cursor: pointer;
+
+    &.is-on {
+      background: var(--pulse-green);
+    }
+  }
+
+  &__names {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: var(--pulse-space-sm);
+    min-width: 0;
+    line-height: var(--line-height-medium);
+
+    &,
+    &:visited,
+    &:hover,
+    &:focus-visible {
+      color: var(--primary);
+    }
+
+    &:hover .sidebar-user-profile__name,
+    &:focus-visible .sidebar-user-profile__name {
+      text-decoration: underline;
+    }
+  }
+
+  &__name {
+    font-size: var(--pulse-body-size);
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__title {
+    color: var(--pulse-gray-500);
+    font-size: var(--pulse-xs-size);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__notifications {
+    margin-inline-start: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--pulse-space-xs);
+    flex-shrink: 0;
+    font-size: var(--pulse-small-size);
+    font-weight: 600;
+
+    &,
+    &:visited {
+      color: var(--pulse-panel-accent);
+    }
+  }
+
+  &__stats {
+    --d-skeleton-fill: var(--pulse-gray-100);
+    display: flex;
+    gap: var(--pulse-space-sm);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__stat {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__stat-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--pulse-space-xs) 0;
+    border-radius: var(--pulse-radius-md);
+    background: var(--pulse-surface);
+    line-height: var(--line-height-medium);
+
+    &,
+    &:visited {
+      color: var(--primary);
+    }
+
+    &:hover,
+    &:focus-visible {
+      background: var(--d-sidebar-highlight-background);
+    }
+  }
+
+  &__stat-value {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  &__stat-label {
+    color: var(--pulse-gray-500);
+    font-size: var(--pulse-xs-size);
+  }
+
+  // visitors: login and signup side by side
+  &.--anonymous {
+    flex-direction: row;
+    gap: var(--pulse-space-sm);
+
+    .btn {
+      flex: 1;
+      justify-content: center;
+    }
+  }
+}

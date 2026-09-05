@@ -1,0 +1,127 @@
+// The sidebar's own collapse control replaces the header toggle on desktop
+// (sidebar-collapse-toggle.gjs). Collapsed, the cockpit becomes an icon
+// rail: avatar, quick action icons and account icons stay, everything with
+// text goes. The header and main grids follow --d-sidebar-width.
+html.desktop-view {
+  .header-sidebar-toggle {
+    display: none;
+  }
+
+  .d-header .home-logo-wrapper-outlet {
+    margin-left: var(--pulse-space-md);
+  }
+}
+
+body.sidebar-collapsed {
+  --d-sidebar-width: 4.5rem;
+
+  // the header's logo column normally mirrors the sidebar width; the rail is
+  // too narrow for the logo, so the column takes the logo's own width
+  .d-header > .wrap .contents {
+    grid-template-columns:
+      auto
+      minmax(0, 24rem)
+      1fr
+      auto;
+  }
+
+  .sidebar-wrapper {
+    --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
+      var(--pulse-space-sm);
+  }
+
+  // new topic: a square with the icon centred; the icon keeps a label margin
+  // otherwise
+  .block-new-topic {
+    display: flex;
+    justify-content: center;
+
+    &__button {
+      width: var(--pulse-new-topic-height);
+      padding-inline: 0;
+    }
+
+    .d-button-label {
+      display: none;
+    }
+
+    .d-icon {
+      margin: 0;
+    }
+  }
+
+  // bottom group: avatar and icon buttons only
+  .sidebar-user {
+    padding-inline: var(--pulse-space-sm);
+
+    &__toggle {
+      display: none;
+    }
+  }
+
+  .sidebar-user-profile {
+    align-items: center;
+
+    &__identity {
+      justify-content: center;
+    }
+
+    &__badges,
+    &__text,
+    &__notifications,
+    &__stats,
+    &.--anonymous .d-button-label {
+      display: none;
+    }
+
+    &__row {
+      justify-content: center;
+      padding-inline-end: 0;
+    }
+
+    &.--anonymous {
+      flex-direction: column;
+    }
+  }
+
+  .sidebar-user-actions {
+    &__link {
+      justify-content: center;
+      padding-inline: 0;
+    }
+
+    &__label,
+    &__switch {
+      display: none;
+    }
+  }
+
+  // everything with text goes; quick actions stay as icons
+  .sidebar-section-wrapper:not([data-section-name="pulse-quick-actions"]),
+  .sidebar-footer-wrapper,
+  .sidebar__panel-switch-button {
+    display: none;
+  }
+
+  .sidebar-section-wrapper[data-section-name="pulse-quick-actions"] {
+    .sidebar-section-link {
+      justify-content: center;
+      padding-inline: 0;
+    }
+
+    .sidebar-section-link-prefix {
+      margin: 0;
+    }
+
+    .sidebar-section-link-content-text {
+      display: none;
+    }
+
+    .sidebar-section-link-content-badge {
+      position: absolute;
+      top: 0;
+      right: var(--pulse-space-xs);
+      font-size: 0.625rem;
+    }
+  }
+}

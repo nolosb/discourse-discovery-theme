@@ -31,3 +31,45 @@
 html.desktop-view .d-header-icons .chat-header-icon {
   display: none;
 }
+
+// User menu as notifications only. The bell comes from
+// header-notifications.gjs, body-sized and in a firm tone; the avatar,
+// the status bubble and the profile tab go, since the sidebar carries
+// identity and account actions.
+.d-header-icons .user-menu-panel {
+  img.avatar,
+  .user-status-background {
+    display: none;
+  }
+
+  .header-notifications-icon {
+    font-size: var(--pulse-body-size);
+    color: var(--primary-high);
+  }
+
+  .icon {
+    box-sizing: border-box;
+    width: var(--pulse-header-menu-width);
+    height: var(--pulse-header-menu-width);
+  }
+}
+
+.user-menu.revamped .tabs-list .btn {
+  box-sizing: border-box;
+  width: var(--pulse-header-menu-width);
+  justify-content: center;
+}
+
+#user-menu-button-profile {
+  display: none;
+}
+
+.user-menu.revamped .bottom-tabs {
+  border-top: none;
+}
+
+// Visitors log in and sign up from the sidebar's bottom group on desktop;
+// mobile keeps the header buttons since the sidebar is collapsed there.
+html.desktop-view .d-header .auth-buttons {
+  display: none;
+}

@@ -99,23 +99,23 @@
 @mixin sidebar-rows($block) {
   display: flex;
   flex-direction: column;
-  gap: var(--pulse-space-xs);
   margin: 0;
   padding: 0;
   list-style: none;
 
+  // same row height and horizontal padding as core's section links, so
+  // icons and labels line up with the sections below
   .#{$block}__link {
     display: flex;
     align-items: center;
     gap: var(--pulse-space-sm);
     width: 100%;
-    min-height: 2rem;
-    padding: var(--pulse-space-xs) var(--pulse-space-sm);
+    min-height: var(--d-sidebar-row-height);
+    padding: 0 var(--d-sidebar-row-horizontal-padding);
     border: 0;
     border-radius: var(--pulse-radius-md);
     background: transparent;
     font: inherit;
-    font-size: var(--pulse-small-size);
     text-align: start;
     cursor: pointer;
 
@@ -133,10 +133,14 @@
 
   .#{$block}__icon {
     display: inline-flex;
-    width: 1.25rem;
+    width: var(--d-sidebar-section-link-prefix-width, 1.5rem);
     justify-content: center;
     flex-shrink: 0;
     color: var(--d-sidebar-link-icon-color);
+
+    .d-icon {
+      font-size: var(--d-sidebar-section-link-icon-size, 1em);
+    }
   }
 
   .#{$block}__label {
@@ -149,7 +153,7 @@
 
   .#{$block}__count {
     flex-shrink: 0;
-    font-size: var(--pulse-xs-size);
+    font-size: var(--font-down-1);
     font-weight: 600;
     font-variant-numeric: tabular-nums;
     color: var(--pulse-panel-accent);
