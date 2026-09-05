@@ -39,12 +39,7 @@
     }
   },
   "modifiers": {
-    "svg_icons": [
-      "trophy",
-      "compass",
-      "far-face-smile",
-      "far-circle-dot"
-    ]
+    "svg_icons": ["far-face-smile", "far-circle-dot"]
   },
   "learn_more": "https://meta.discourse.org/t/beginners-guide-to-using-discourse-themes/91966"
 }

@@ -68,18 +68,23 @@
   // Page
   --pulse-page-width: 1000px;
 
-  // Discovery sidebar and its panels, all derived from the tokens above.
-  // Change a value here and every panel follows.
-  --pulse-discovery-sidebar-width: 18rem;
-  --pulse-discovery-sidebar-gap: var(--pulse-space-lg);
-  --pulse-panel-gap: var(--pulse-space-md);
-  --pulse-panel-bg: var(--pulse-surface);
-  --pulse-panel-border: var(--pulse-border);
-  --pulse-panel-radius: var(--d-border-radius-large);
+  // Panel tokens shared by the cockpit components and the Discovery Sidebar
+  // component's overrides below.
   --pulse-panel-padding: var(--pulse-space-md);
-  --pulse-panel-title-size: var(--pulse-body-size);
-  --pulse-panel-text-size: var(--pulse-small-size);
-  --pulse-panel-muted: var(--pulse-gray-500);
   --pulse-panel-accent: var(--tertiary);
-  --pulse-mark-size: 1.25rem;
+
+  // Discovery Sidebar component: restyle its panels from the tokens above.
+  // Change a value here and every panel follows.
+  --discovery-sidebar-width: 18rem;
+  --discovery-sidebar-gap: var(--pulse-space-lg);
+  --discovery-sidebar-panel-gap: var(--pulse-space-md);
+  --discovery-sidebar-panel-bg: var(--pulse-surface);
+  --discovery-sidebar-panel-border: var(--pulse-border);
+  --discovery-sidebar-panel-radius: var(--d-border-radius-large);
+  --discovery-sidebar-panel-padding: var(--pulse-panel-padding);
+  --discovery-sidebar-panel-title-size: var(--pulse-body-size);
+  --discovery-sidebar-panel-text-size: var(--pulse-small-size);
+  --discovery-sidebar-panel-muted: var(--pulse-gray-500);
+  --discovery-sidebar-panel-accent: var(--pulse-panel-accent);
+  --discovery-sidebar-row-hover-bg: var(--pulse-gray-50);
 }

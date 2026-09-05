@@ -1,11 +1,12 @@
 # Pulse
 
-A clean community theme for Discourse: a full-width layout and a discovery sidebar whose panels admins configure themselves.
+A clean community theme for Discourse: a cockpit sidebar on the left, a notifications-only header, and a configurable discovery sidebar on the right.
 
-Built on the Blocks API:
+Built on the Blocks API and core sidebar sections:
 
-- **Discovery sidebar blocks** — space (the current category and its subcategories), leaderboard, and resource links. Every entry of a block's setting is one panel, scoped to categories or acting as the site-wide default.
-- **Full-width layout** with a persistent header logo and a header "New Topic" button
+- **Cockpit sidebar** — new topic button, quick actions (new, messages, drafts, bookmarks), site, chat and staff sections, and a collapsible user profile with badges, presence and status.
+- **Discovery sidebar** — provided by the [Discovery Sidebar](https://github.com/nolosb/discourse-discovery-sidebar) theme component (space, leaderboard and resource panels). Install it alongside Pulse; the theme restyles it through its `--discovery-sidebar-*` tokens and widens the page while a panel renders.
+- **Full-width layout** with a persistent header logo.
 
 ## Development
 
