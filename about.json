@@ -38,8 +38,6 @@
       "love": "ef4444"
     }
   },
-  "modifiers": {
-    "svg_icons": ["far-face-smile", "far-circle-dot"]
-  },
+  "modifiers": {},
   "learn_more": "https://meta.discourse.org/t/beginners-guide-to-using-discourse-themes/91966"
 }

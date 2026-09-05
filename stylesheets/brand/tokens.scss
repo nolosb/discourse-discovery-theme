@@ -73,6 +73,20 @@
   --pulse-panel-padding: var(--pulse-space-md);
   --pulse-panel-accent: var(--tertiary);
 
+  // Sidebar User Menu component: the identity group at the sidebar bottom.
+  --sidebar-user-menu-bg: var(--pulse-gray-50);
+  --sidebar-user-menu-border: var(--pulse-border);
+  --sidebar-user-menu-padding: var(--pulse-space-md);
+  --sidebar-user-menu-radius: var(--pulse-radius-md);
+  --sidebar-user-menu-muted: var(--pulse-gray-500);
+  --sidebar-user-menu-accent: var(--pulse-panel-accent);
+  --sidebar-user-menu-online: var(--pulse-green);
+  --sidebar-user-menu-text-size: var(--pulse-body-size);
+  --sidebar-user-menu-meta-size: var(--pulse-meta-size);
+  --sidebar-user-menu-items-size: var(--pulse-small-size);
+  --sidebar-user-menu-icon-size: var(--pulse-small-size);
+  --sidebar-user-menu-bell-size: var(--pulse-body-size);
+
   // Discovery Sidebar component: restyle its panels from the tokens above.
   // Change a value here and every panel follows.
   --discovery-sidebar-width: 18rem;
@@ -83,7 +97,9 @@
   --discovery-sidebar-panel-radius: var(--d-border-radius-large);
   --discovery-sidebar-panel-padding: var(--pulse-panel-padding);
   --discovery-sidebar-panel-title-size: var(--pulse-body-size);
+  --discovery-sidebar-panel-heading-size: var(--pulse-h4-size);
   --discovery-sidebar-panel-text-size: var(--pulse-small-size);
+  --discovery-sidebar-panel-meta-size: var(--pulse-xs-size);
   --discovery-sidebar-panel-muted: var(--pulse-gray-500);
   --discovery-sidebar-panel-accent: var(--pulse-panel-accent);
   --discovery-sidebar-row-hover-bg: var(--pulse-gray-50);

@@ -3,7 +3,7 @@
 }
 
 // White sidebar on the gray page; the bottom identity group is the one
-// shaded surface (sidebar-user.scss). Active and hover states are core's.
+// shaded surface (Sidebar User Menu component). Active and hover states are core's.
 .sidebar-wrapper {
   --d-sidebar-background: var(--pulse-surface);
   --d-sidebar-border-color: var(--pulse-gray-200);
@@ -14,17 +14,6 @@
   --d-sidebar-header-icon-color: var(--pulse-gray-400);
   --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
     var(--pulse-space-md);
-}
-
-// The footer joins the bottom group: same gray, its own border above,
-// and no scroll fade.
-.sidebar-footer-wrapper {
-  background: var(--pulse-gray-50);
-  border-top: var(--pulse-border);
-
-  .sidebar-footer-container::before {
-    display: none;
-  }
 }
 
 // The left sidebar is the user's cockpit, built from blocks and API sections.
@@ -76,4 +65,17 @@
       color: var(--pulse-panel-accent);
     }
   }
+}
+
+// Drafts already sit in the quick actions above; the account menu (Sidebar
+// User Menu component) need not repeat them.
+.sidebar-user-menu__items .drafts {
+  display: none;
+}
+
+// The sidebar is flush with the viewport edge in the full-width layout; the
+// identity group and footer edges would draw a line along the screen edge.
+.sidebar-user-menu,
+.sidebar-footer-wrapper {
+  border-left: 0;
 }

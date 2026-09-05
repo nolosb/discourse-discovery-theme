@@ -24,7 +24,7 @@
 }
 
 .d-header #site-text-logo {
-  font-size: clamp(var(--font-0), 2.5vw, var(--font-up-2));
+  font-size: clamp(var(--pulse-body-size), 2.5vw, var(--pulse-h3-size));
 
   .has-sidebar-page & {
     white-space: wrap;

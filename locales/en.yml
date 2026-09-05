@@ -4,27 +4,6 @@ en:
     settings:
       hide_navbar_dropdowns:
         description: "Hide the category and tag dropdowns in the navbar on pages where discovery sidebar panels render."
-      user:
-        description: "The profile at the bottom of the left sidebar: avatar with online dot, name and title, a summary line, and badges and stats when opened. Anonymous visitors see login and signup instead."
-        schema:
-          properties:
-            placement:
-              label: "Placement"
-              description: "Where this profile renders. Choose none to disable it."
-            show_title:
-              label: "Show user title"
-              description: "Falls back to the trust level when the user has no title."
-            show_presence:
-              label: "Show online dot"
-              description: "A dot on the avatar shows and toggles online presence."
-            show_badges:
-              label: "Show badges"
-              description: "Up to three featured badges beside the avatar, with a link to the rest."
-            show_notifications:
-              label: "Show unread notifications"
-            show_stats:
-              label: "Show stats"
-              description: "Topics, replies and likes received from the user's summary."
       new_topic:
         description: "The new topic button at the top of the left sidebar."
         schema:
@@ -102,26 +81,6 @@ en:
             show_direct_messages:
               label: "Show direct messages"
               description: "Only when the user can access direct messages."
-      user_actions:
-        description: "The account menu that unfolds under the profile at the bottom of the left sidebar: status, online, pause notifications, preferences and log out."
-        schema:
-          properties:
-            placement:
-              label: "Placement"
-              description: "Where this menu renders. Choose none to disable it."
-            show_status:
-              label: "Show status"
-              description: "The user's custom status; clicking it opens the status dialog. Needs user status enabled on the site."
-            show_presence:
-              label: "Show online switch"
-            show_do_not_disturb:
-              label: "Show pause notifications switch"
-            show_preferences:
-              label: "Show preferences"
-            show_log_out:
-              label: "Show log out"
-  user_actions:
-    preferences: "Preferences"
   sidebar:
     collapse: "Collapse sidebar"
     expand: "Expand sidebar"
@@ -145,16 +104,3 @@ en:
     drafts: "Drafts"
     bookmarks: "Bookmarks"
     messages: "Messages"
-  user:
-    log_in: "Log in"
-    sign_up: "Sign up"
-    no_status: "no status"
-    show_menu: "Show account menu"
-    hide_menu: "Hide account menu"
-    stats:
-      topics: "Topics"
-      replies: "Replies"
-      likes: "Likes"
-    unread_notifications:
-      one: "%{count} unread"
-      other: "%{count} unread"

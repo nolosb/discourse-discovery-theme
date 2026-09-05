@@ -2,37 +2,6 @@ hide_navbar_dropdowns:
   type: bool
   default: false
 
-user:
-  type: objects
-  default:
-    - placement: sidebar
-      show_title: true
-      show_presence: true
-      show_badges: true
-      show_notifications: false
-      show_stats: false
-  schema:
-    name: user
-    identifier: placement
-    properties:
-      placement:
-        type: enum
-        required: true
-        default: sidebar
-        choices:
-          - sidebar
-          - none
-      show_title:
-        type: boolean
-      show_presence:
-        type: boolean
-      show_badges:
-        type: boolean
-      show_notifications:
-        type: boolean
-      show_stats:
-        type: boolean
-
 quick_actions:
   type: objects
   default:
@@ -116,37 +85,6 @@ chat:
       show_channels:
         type: boolean
       show_direct_messages:
-        type: boolean
-
-user_actions:
-  type: objects
-  default:
-    - placement: sidebar
-      show_status: true
-      show_presence: true
-      show_do_not_disturb: true
-      show_preferences: true
-      show_log_out: true
-  schema:
-    name: user_actions
-    identifier: placement
-    properties:
-      placement:
-        type: enum
-        required: true
-        default: sidebar
-        choices:
-          - sidebar
-          - none
-      show_status:
-        type: boolean
-      show_presence:
-        type: boolean
-      show_do_not_disturb:
-        type: boolean
-      show_preferences:
-        type: boolean
-      show_log_out:
         type: boolean
 
 site:

@@ -50,48 +50,32 @@ body.sidebar-collapsed {
     }
   }
 
-  // bottom group: avatar and icon buttons only
-  .sidebar-user {
+  // bottom group (Sidebar User Menu component): avatar and icon rows only
+  .sidebar-user-menu {
     padding-inline: var(--pulse-space-sm);
 
     &__toggle {
       display: none;
     }
-  }
 
-  .sidebar-user-profile {
-    align-items: center;
+    &__items {
+      a,
+      .btn.profile-tab-btn {
+        justify-content: center;
+        padding-inline: 0;
+      }
 
-    &__identity {
-      justify-content: center;
-    }
-
-    &__badges,
-    &__text,
-    &__notifications,
-    &__stats,
-    &.--anonymous .d-button-label {
-      display: none;
-    }
-
-    &__row {
-      justify-content: center;
-      padding-inline-end: 0;
-    }
-
-    &.--anonymous {
-      flex-direction: column;
+      .item-label {
+        display: none;
+      }
     }
   }
 
-  .sidebar-user-actions {
-    &__link {
-      justify-content: center;
-      padding-inline: 0;
-    }
+  .sidebar-user-menu-profile {
+    justify-content: center;
+    padding-inline-end: 0;
 
-    &__label,
-    &__switch {
+    &__text {
       display: none;
     }
   }
