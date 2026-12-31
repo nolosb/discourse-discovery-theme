@@ -57,8 +57,8 @@ html.desktop-view .d-header-icons .chat-header-icon {
   display: none;
 }
 
-// The Sidebar User Menu component turns the header user menu into a bell.
-// Its tab column takes the header button width so the bell sits over its tab
+// With the user menu in the sidebar, the header button is a bell. The menu's
+// tab column takes the header button width so the bell sits over its tab
 // when the menu opens.
 .user-menu.revamped .tabs-list .btn {
   box-sizing: border-box;

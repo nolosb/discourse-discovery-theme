@@ -1,7 +1,6 @@
-// White sidebar on the gray page; the bottom identity group is the one
-// shaded surface (Sidebar User Menu component). Active and hover states are
-// core's. Overflow stays visible so the edge-mounted collapse control can
-// straddle the border.
+// White sidebar on the gray page, the user menu at the bottom included.
+// Active and hover states are core's. Overflow stays visible so the
+// edge-mounted collapse control can straddle the border.
 .sidebar-wrapper {
   --d-sidebar-background: var(--t-Discovery-color-background-default);
   --d-sidebar-border-color: var(--t-Discovery-color-border-default);
@@ -62,15 +61,8 @@
   }
 }
 
-// Drafts already sit in the quick actions above; the account menu (Sidebar
-// User Menu component) need not repeat them.
-.sidebar-user-menu__items .drafts {
-  display: none;
-}
-
 // The sidebar is flush with the viewport edge in the full-width layout; the
-// identity group and footer edges would draw a line along the screen edge.
-.sidebar-user-menu,
+// footer's edge would draw a line along the screen edge.
 .sidebar-footer-wrapper {
   border-left: 0;
 }

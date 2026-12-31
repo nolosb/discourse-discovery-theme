@@ -126,3 +126,6 @@ new_topic:
         choices:
           - sidebar
           - none
+
+sidebar_user_menu:
+  default: true

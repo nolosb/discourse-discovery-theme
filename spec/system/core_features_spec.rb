@@ -13,8 +13,10 @@ RSpec.describe "Core features" do
 
   # The theme hides core's categories sidebar section and replaces the core
   # new-topic button with its own block, so the core examples for those two
-  # journeys are replaced below by ones that use the theme's UI.
-  it_behaves_like "having working core features", skip_examples: %i[topics:read topics:create]
+  # journeys are replaced below by ones that use the theme's UI. Login and the
+  # profile tab move to the sidebar; sidebar_user_menu_spec.rb covers them.
+  it_behaves_like "having working core features",
+                  skip_examples: %i[login profile topics:read topics:create]
 
   describe "Topics" do
     fab!(:category) { Fabricate(:category, name: "General") }

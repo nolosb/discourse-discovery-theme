@@ -2,6 +2,7 @@ en:
   theme_metadata:
     description: "A clean community theme: a cockpit sidebar on the left and a configurable discovery sidebar on the right (via the Discovery Sidebar component)."
     settings:
+      sidebar_user_menu: "Show the user menu at the bottom of the left sidebar and keep the header for notifications. Visitors log in and sign up from the sidebar."
       new_topic:
         description: "The new topic button at the top of the left sidebar."
         schema:
@@ -102,3 +103,7 @@ en:
     drafts: "Drafts"
     bookmarks: "Bookmarks"
     messages: "Messages"
+  user_menu:
+    show: "Show account menu"
+    hide: "Hide account menu"
+    no_status: "no status"

@@ -13,6 +13,7 @@
   --t-Discovery-color-text-accent: var(--tertiary);
   --t-Discovery-color-icon-muted: var(--primary-500);
   --t-Discovery-color-icon-faint: var(--primary-400);
+  --t-Discovery-color-icon-accent: var(--tertiary);
 
   // Borders
   --t-Discovery-border-width: 1px;
@@ -52,6 +53,8 @@
   // reads that button's height too.
   --t-Discovery-BlockNewTopic-size-block: 2.5rem;
   --t-Discovery-SidebarCollapseToggle-size-control: 1.5rem;
+  --t-Discovery-SidebarUserMenuProfile-size-avatar: 2.5rem;
+  --t-Discovery-SidebarUserMenuProfile-size-avatar-expanded: 3.5rem;
 
   // Core variables: tags and topic list stats match category badges; page
   // and sidebar widths
@@ -63,21 +66,6 @@
   // Core mixes tertiary toward the background for badges on light schemes;
   // the theme's blue holds up at full strength, so use it everywhere
   --tertiary-med-or-tertiary: var(--tertiary);
-
-  // Sidebar User Menu component: the identity group at the sidebar bottom.
-  --tc-sidebarUserMenu-bg: var(--t-Discovery-color-background-sunken);
-  --tc-sidebarUserMenu-border: var(--t-Discovery-border-width) solid
-    var(--t-Discovery-color-border-default);
-  --tc-sidebarUserMenu-padding: var(--space-4);
-  --tc-sidebarUserMenu-radius: var(--t-Discovery-border-radius-md);
-  --tc-sidebarUserMenu-muted: var(--t-Discovery-color-text-muted);
-  --tc-sidebarUserMenu-accent: var(--t-Discovery-color-text-accent);
-  --tc-sidebarUserMenu-online: var(--t-Discovery-color-background-success);
-  --tc-sidebarUserMenu-text-size: var(--t-Discovery-font-size-md);
-  --tc-sidebarUserMenu-meta-size: var(--t-Discovery-meta-font-size);
-  --tc-sidebarUserMenu-items-size: var(--t-Discovery-font-size-sm);
-  --tc-sidebarUserMenu-icon-size: var(--t-Discovery-font-size-sm);
-  --tc-sidebarUserMenu-bell-size: var(--t-Discovery-font-size-md);
 
   // Discovery Sidebar component: panels follow the tokens above. Spacing and
   // radius keep the component's defaults, which already match.

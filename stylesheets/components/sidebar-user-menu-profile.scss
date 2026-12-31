@@ -1,0 +1,178 @@
+// The profile part of the group: avatar with presence dot, name and title,
+// then the status line or badges.
+.sidebar-user-menu-profile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  padding-inline-end: var(--space-8); // room for the group's chevron
+
+  &__avatar-wrap {
+    position: relative;
+    flex-shrink: 0;
+    display: inline-flex;
+  }
+
+  // closed: a compact avatar; open: a larger one with the badges beside it
+  &__avatar .avatar {
+    display: block;
+    width: var(--t-Discovery-SidebarUserMenuProfile-size-avatar);
+    height: var(--t-Discovery-SidebarUserMenuProfile-size-avatar);
+    border-radius: var(--t-Discovery-border-radius-md);
+
+    .--expanded & {
+      width: var(--t-Discovery-SidebarUserMenuProfile-size-avatar-expanded);
+      height: var(--t-Discovery-SidebarUserMenuProfile-size-avatar-expanded);
+    }
+  }
+
+  // a dot on the avatar's corner, filled with the online colour when present
+  &__presence {
+    position: absolute;
+    right: -0.125rem;
+    bottom: -0.125rem;
+    box-sizing: border-box;
+    width: 0.875rem;
+    height: 0.875rem;
+    padding: 0;
+    border: 2px solid var(--d-sidebar-background);
+    border-radius: 50%;
+    background: var(--t-Discovery-color-icon-faint);
+    cursor: pointer;
+
+    &.is-on {
+      background: var(--t-Discovery-color-background-success);
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--space-1);
+    min-width: 0;
+  }
+
+  &__names {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    column-gap: var(--space-2);
+    min-width: 0;
+    line-height: var(--line-height-medium);
+
+    &,
+    &:visited,
+    &:hover,
+    &:focus-visible {
+      color: var(--primary);
+    }
+
+    &:hover .sidebar-user-menu-profile__name,
+    &:focus-visible .sidebar-user-menu-profile__name {
+      text-decoration: underline;
+    }
+  }
+
+  &__name,
+  &__title,
+  &__status {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__name {
+    font-size: var(--t-Discovery-font-size-md);
+    font-weight: 700;
+  }
+
+  &__title {
+    color: var(--t-Discovery-color-text-muted);
+    font-size: var(--t-Discovery-meta-font-size);
+  }
+
+  // "Online · status" with the status emoji, or "no status"
+  &__summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    min-width: 0;
+    color: var(--t-Discovery-color-text-muted);
+    font-size: var(--t-Discovery-meta-font-size);
+    white-space: nowrap;
+
+    .emoji {
+      flex-shrink: 0;
+      width: 1em;
+      height: 1em;
+    }
+
+    &.is-set {
+      color: var(--primary-high);
+    }
+  }
+
+  &__presence-text,
+  &__dot {
+    color: var(--t-Discovery-color-text-muted);
+  }
+
+  // featured badges as small tiles, tinted by badge type, plus the rest
+  &__badges {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__badge {
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: var(--t-Discovery-border-radius-md);
+      color: var(--secondary);
+      font-size: var(--t-Discovery-meta-font-size);
+    }
+
+    img {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    &.--gold a {
+      background: var(--gold);
+    }
+
+    &.--silver a {
+      background: var(--silver);
+    }
+
+    &.--bronze a {
+      background: var(--bronze);
+    }
+
+    &.--more a {
+      width: auto;
+      padding-inline: var(--space-1);
+      color: var(--t-Discovery-color-text-muted);
+      font-weight: 600;
+    }
+  }
+
+  // visitors: login and signup side by side
+  &.--anonymous {
+    padding-inline-end: 0;
+
+    .btn {
+      flex: 1;
+      justify-content: center;
+    }
+  }
+}

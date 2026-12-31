@@ -1,0 +1,136 @@
+// Profile and account menu as one group at the bottom, on the sidebar's own
+// surface and set off by a border, with a chevron in its top right corner
+// that opens and closes the menu.
+.sidebar-user-menu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-top: var(--t-Discovery-border-width) solid
+    var(--t-Discovery-color-border-default);
+  background: var(--d-sidebar-background);
+
+  &__toggle {
+    --d-button-flat-icon-color: var(--d-sidebar-link-icon-color);
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-2);
+  }
+
+  // The list is core's profile tab content, whose own styles only apply
+  // inside the header dropdown. Rows are shaped like core's sidebar links and
+  // use the same icon column, so icons and labels line up with them.
+  &__items {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    margin: 0;
+    padding: 0;
+    font-size: var(--t-Discovery-font-size-sm);
+    list-style: none;
+
+    a,
+    .btn.profile-tab-btn {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: var(--d-sidebar-section-link-prefix-margin-right);
+      box-sizing: border-box;
+      width: 100%;
+      min-height: var(--d-sidebar-row-height);
+      padding: 0 var(--d-sidebar-row-horizontal-padding);
+      border: 0;
+      border-radius: var(--t-Discovery-border-radius-md);
+      color: var(--d-sidebar-link-color);
+      font-size: inherit;
+
+      &:hover,
+      &:focus-visible {
+        background: var(--d-sidebar-highlight-background);
+        color: var(--d-sidebar-highlight-color);
+      }
+    }
+
+    .d-icon {
+      flex-shrink: 0;
+      width: var(--d-sidebar-section-link-prefix-width);
+      margin: 0;
+      color: var(--d-sidebar-link-icon-color);
+      font-size: var(--t-Discovery-font-size-sm);
+    }
+
+    .emoji {
+      flex-shrink: 0;
+      width: var(--d-sidebar-section-link-prefix-width);
+      height: 1.25em;
+      object-fit: contain;
+    }
+
+    .enabled .d-icon {
+      color: var(--t-Discovery-color-icon-accent);
+    }
+
+    .item-label {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    // drafts already sit in the quick actions above
+    .drafts {
+      display: none;
+    }
+
+    .relative-date {
+      color: var(--t-Discovery-color-text-muted);
+      font-size: var(--t-Discovery-meta-font-size);
+    }
+
+    hr {
+      width: 100%;
+      margin: var(--space-1) 0;
+      border: 0;
+      border-top: var(--t-Discovery-border-width) solid
+        var(--t-Discovery-color-border-default);
+    }
+  }
+}
+
+// What the menu replaces elsewhere. These hide core's own controls, so they
+// only apply while the setting puts the menu in the sidebar.
+@if $sidebar_user_menu == "true" {
+  .d-header-icons .user-menu-panel {
+    img.avatar,
+    .user-status-background {
+      display: none;
+    }
+  }
+
+  #user-menu-button-profile {
+    display: none;
+  }
+
+  .user-menu.revamped .bottom-tabs {
+    border-top: none;
+  }
+
+  // Visitors log in and sign up from the sidebar on desktop. The header
+  // keeps its buttons on mobile and whenever the sidebar is closed.
+  html.desktop-view .has-sidebar-page .d-header .auth-buttons {
+    display: none;
+  }
+
+  // The footer joins the group above: its own border, and no scroll fade.
+  .sidebar-footer-wrapper {
+    border-top: var(--t-Discovery-border-width)
+      solid
+      var(--t-Discovery-color-border-default);
+
+    .sidebar-footer-container::before {
+      display: none;
+    }
+  }
+}
