@@ -5,7 +5,8 @@
 // sidebar's width on top of the page width and the list keeps its size.
 #main-outlet-wrapper:has(.discovery-layout .block-panel) {
   --d-max-width: calc(
-    var(--t-discovery-page-width) + var(--tc-discoverySidebar-width) +
-      var(--tc-discoverySidebar-gap)
+    var(--t-Discovery-page-size-inline) +
+      var(--tc-DiscoverySidebar-size-inline) +
+      var(--tc-DiscoverySidebar-space-gap-inline)
   );
 }

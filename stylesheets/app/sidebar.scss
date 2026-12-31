@@ -3,15 +3,15 @@
 // core's. Overflow stays visible so the edge-mounted collapse control can
 // straddle the border.
 .sidebar-wrapper {
-  --d-sidebar-background: var(--t-discovery-surface);
-  --d-sidebar-border-color: var(--t-discovery-gray-200);
+  --d-sidebar-background: var(--t-Discovery-color-background-default);
+  --d-sidebar-border-color: var(--t-Discovery-color-border-default);
   --d-sidebar-section-border-color: transparent;
-  --d-sidebar-link-color: var(--t-discovery-gray-700);
-  --d-sidebar-link-icon-color: var(--t-discovery-gray-500);
-  --d-sidebar-header-color: var(--t-discovery-gray-500);
-  --d-sidebar-header-icon-color: var(--t-discovery-gray-400);
+  --d-sidebar-link-color: var(--t-Discovery-sidebar-color-text-default);
+  --d-sidebar-link-icon-color: var(--t-Discovery-color-icon-muted);
+  --d-sidebar-header-color: var(--t-Discovery-color-text-muted);
+  --d-sidebar-header-icon-color: var(--t-Discovery-color-icon-faint);
   --sidebar-section-wrapper-padding: var(--main-outlet-padding-top)
-    var(--t-discovery-space-md);
+    var(--space-4);
   overflow: visible;
 }
 
@@ -46,9 +46,10 @@
 
   .sidebar-section-wrapper[data-section-name="discovery-quick-actions"] {
     order: -1;
-    margin-bottom: var(--t-discovery-space-sm);
-    padding-bottom: var(--t-discovery-space-sm);
-    border-bottom: var(--t-discovery-border);
+    margin-bottom: var(--space-2);
+    padding-bottom: var(--space-2);
+    border-bottom: var(--t-Discovery-border-width) solid
+      var(--t-Discovery-color-border-default);
 
     .sidebar-section-link-content-badge {
       color: var(--primary);
@@ -56,7 +57,7 @@
     }
 
     [data-list-item-name="discovery-new"] .sidebar-section-link-content-badge {
-      color: var(--t-discovery-accent);
+      color: var(--t-Discovery-color-text-accent);
     }
   }
 }

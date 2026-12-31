@@ -1,11 +1,11 @@
 // Stands apart at the top: a full-width primary button with its own
 // breathing room below before the shortcut rows.
 .block-new-topic {
-  padding: 0 0 var(--t-discovery-space-md);
+  padding: 0 0 var(--space-4);
 
   &__button {
     width: 100%;
-    height: var(--t-discovery-new-topic-height);
+    height: var(--t-Discovery-BlockNewTopic-size-block);
     justify-content: center;
     font-weight: 600;
   }
