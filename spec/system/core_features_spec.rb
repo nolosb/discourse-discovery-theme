@@ -15,8 +15,38 @@ RSpec.describe "Core features" do
   # new-topic button with its own block, so the core examples for those two
   # journeys are replaced below by ones that use the theme's UI. Login and the
   # profile tab move to the sidebar; sidebar_user_menu_spec.rb covers them.
+  # Quick search uses the header's search field instead of core's icon.
   it_behaves_like "having working core features",
-                  skip_examples: %i[login profile topics:read topics:create]
+                  skip_examples: %i[
+                    login
+                    profile
+                    search:quick_search
+                    topics:read
+                    topics:create
+                  ]
+
+  describe "Quick search" do
+    fab!(:topic, :topic_with_op)
+
+    let(:search_page) { PageObjects::Pages::Search.new }
+
+    before do
+      SearchIndexer.enable
+      SearchIndexer.index(topic, force: true)
+    end
+
+    after { SearchIndexer.disable }
+
+    it "searches from the header field" do
+      visit("/")
+      expect(search_page).to have_search_field
+      expect(search_page).to have_no_search_icon
+
+      search_page.type_in_search_menu(topic.title)
+      search_page.click_search_menu_link
+      expect(search_page).to have_topic_title_for_first_search_result(topic.title)
+    end
+  end
 
   describe "Topics" do
     fab!(:category) { Fabricate(:category, name: "General") }
