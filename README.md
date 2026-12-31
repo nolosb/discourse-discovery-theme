@@ -1,9 +1,17 @@
 # Discovery
 
-A clean community theme for Discourse: a cockpit sidebar on the left, a notifications-only header, and a configurable discovery sidebar on the right.
+A clean community theme for Discourse with a full-width layout and navigation in the left sidebar.
 
-Built on the Blocks API and core sidebar sections:
+- **Left sidebar:** new topic button, shortcuts (new, messages, drafts, bookmarks), site, chat and staff links, and the user menu. It collapses to an icon rail.
+- **Header:** logo, search field and notifications. The welcome banner is off.
+- **Right sidebar:** panels from the [Discovery Sidebar](https://github.com/discourse/discourse-discovery-sidebar) component, installed separately and styled by the theme.
 
-- **Cockpit sidebar** — new topic button, quick actions (new, messages, drafts, bookmarks), site, chat and staff sections, and a collapsible identity group at the bottom (profile, presence, status and core's account actions; the header keeps notifications only). Turn off `sidebar_user_menu` to keep the user menu in the header.
-- **Discovery sidebar** — provided by the Discovery Sidebar theme component (space, leaderboard and resource panels). Install it alongside Discovery; the theme restyles it through its `--tc-DiscoverySidebar-*` tokens and widens the page while a panel renders.
-- **Full-width layout** with a persistent header logo.
+## Settings
+
+| Setting | What it does | Default |
+| --- | --- | --- |
+| `sidebar_user_menu` | Shows the user menu, or login and signup for visitors, at the bottom of the left sidebar. When off, both stay in the header. | on |
+
+## Styling
+
+Theme tokens are named `--t-Discovery-*` and defined in `stylesheets/brand/tokens.scss`.
