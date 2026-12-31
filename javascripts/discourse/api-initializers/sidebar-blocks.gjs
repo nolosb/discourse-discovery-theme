@@ -6,7 +6,6 @@ export default apiInitializer((api) => {
     {
       block: BlockNewTopic,
       id: "new-topic",
-      args: { placement: "sidebar" },
       conditions: [
         { type: "user", loggedIn: true },
         { not: { type: "route", pages: ["ADMIN_PAGES"] } },
