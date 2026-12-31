@@ -4,7 +4,10 @@ A clean community theme for Discourse with a full-width layout and navigation in
 
 - **Left sidebar:** new topic button, shortcuts (new, messages, drafts, bookmarks), site, chat and staff links, and the user menu. It collapses to an icon rail.
 - **Header:** logo, search field and notifications. The welcome banner is off.
-- **Right sidebar:** panels from the [Discovery Sidebar](https://github.com/discourse/discourse-discovery-sidebar) component, installed separately and styled by the theme.
+- **Right sidebar:** panels from the [Discovery Sidebar](https://github.com/discourse/discourse-discovery-sidebar) component.
+- **Topic lists:** layouts from the [List Styles](https://github.com/discourse/discourse-list-styles) component.
+
+Both components are installed along with the theme.
 
 ## Settings
 

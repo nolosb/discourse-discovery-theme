@@ -1,6 +1,10 @@
 {
   "name": "Discovery",
   "component": false,
+  "components": [
+    "https://github.com/discourse/discourse-discovery-sidebar",
+    "https://github.com/discourse/discourse-list-styles"
+  ],
   "license_url": "https://github.com/nolosb/discourse-discovery-theme/blob/main/LICENSE",
   "about_url": "https://github.com/nolosb/discourse-discovery-theme",
   "authors": "nolosb",
